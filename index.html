@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NexOps · FTTH Stock Management by WSNex</title>
+<meta name="description" content="NexOps — FTTH / ISP stock management: ONT, STB, cable loops, complaints, recovery, transfers. Android + Windows. Akela, dukaan / chhota ISP, aur bari companies ke liye. Developed by WSNex.">
+<meta name="theme-color" content="#070B14">
+<meta name="keywords" content="FTTH stock management, ISP inventory software, ONT stock, fiber cable loop tracking, ISP software Pakistan, stock management app Android, NexOps, WSNex">
+<meta name="author" content="WSNex">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://nexopsapp.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NexOps">
+<meta property="og:title" content="NexOps · FTTH / ISP Stock Management (Android + Windows)">
+<meta property="og:description" content="ONT, STB, cable loops, complaints, recovery aur staff transfers — offline WiFi par. Admin PC ya Android phone. 7 din free trial.">
+<meta property="og:url" content="https://nexopsapp.github.io/">
+<meta property="og:image" content="https://nexopsapp.github.io/icon-192.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NexOps","applicationCategory":"BusinessApplication",
+ "operatingSystem":"Android, Windows","description":"FTTH / ISP stock management: ONT, STB, fiber cable loops, complaints, recovery, staff transfers. Works offline on office WiFi with admin PC or admin Android phone.",
+ "url":"https://nexopsapp.github.io/","softwareVersion":"3.3",
+ "offers":{"@type":"Offer","price":"0","priceCurrency":"PKR","description":"7 days free trial, then license"},
+ "author":{"@type":"Organization","name":"WSNex"}}
+</script>
+<link rel="icon" href="nexops-icon.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Chakra+Petch:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#070B14;--card:#0D1320;--card2:#111A2C;--line:#1E293B;--text:#F1F5F9;--muted:#94A3B8;--dim:#64748B;
+  --cyan:#22D3EE;--violet:#C084FC;--amber:#FBBF24;--green:#34D399;--grad:linear-gradient(90deg,#22D3EE,#C084FC)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:16px/1.5 'Chakra Petch',system-ui,sans-serif;
+  background-image:radial-gradient(900px 500px at 85% -10%,rgba(192,132,252,.14),transparent 60%),radial-gradient(700px 400px at -10% 10%,rgba(34,211,238,.10),transparent 60%)}
+a{color:var(--cyan);text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+nav{display:flex;align-items:center;gap:12px;padding:12px 0}
+nav .brand{display:flex;align-items:center;gap:10px;font:900 20px Orbitron,sans-serif;letter-spacing:1px;color:var(--text)}
+nav .brand img{width:34px;height:34px}
+.word span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav .links{margin-left:auto;display:flex;gap:16px;font-weight:600;font-size:14px}
+nav .links a{color:var(--muted)} nav .links a:hover{color:var(--text)}
+.hero{padding:28px 0 20px;display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center}
+.tag{font-size:12px;letter-spacing:4px;color:var(--muted);font-weight:600}
+h1{font:900 clamp(34px,6vw,58px)/1.05 Orbitron,sans-serif;margin:6px 0 10px}
+.lead{color:var(--muted);font-size:17px;max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:12px;font-weight:700;border:1px solid var(--line);color:var(--text);background:var(--card)}
+.btn.primary{background:var(--grad);color:#05101A;border:0}
+.btn:hover{filter:brightness(1.1)}
+.phone{justify-self:center;width:230px;border-radius:30px;border:1px solid var(--line);background:var(--card);padding:14px;
+  box-shadow:0 20px 60px rgba(34,211,238,.12);display:flex;flex-direction:column;gap:8px}
+.phone .row{background:var(--card2);border-radius:10px;padding:8px 10px;font-size:12px;display:flex;justify-content:space-between}
+.phone .row b{color:var(--cyan)} .phone .hd{font:900 15px Orbitron;margin-bottom:2px}
+.phone .bar{height:6px;border-radius:9px;background:var(--grad)}
+section{padding:22px 0}
+h2{font:700 24px Orbitron,sans-serif;margin-bottom:4px}
+.sub{color:var(--muted);margin-bottom:14px}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tier{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.tier .n{font:900 13px Orbitron;color:var(--dim);letter-spacing:2px}
+.tier h3{font-size:20px}
+.tier p{color:var(--muted);font-size:14px}
+.tier ul{list-style:none;display:flex;flex-direction:column;gap:4px;font-size:14px}
+.tier li::before{content:"› ";color:var(--cyan);font-weight:700}
+.tier .dl{display:flex;flex-direction:column;gap:8px;margin-top:auto;padding-top:6px}
+.tier.hot{border-color:rgba(34,211,238,.45);box-shadow:0 0 0 1px rgba(34,211,238,.15) inset}
+.chip{display:inline-block;font-size:11px;font-weight:700;padding:3px 8px;border-radius:99px;background:#13213A;color:var(--cyan);align-self:flex-start}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.f b{display:block;margin-bottom:2px} .f span{color:var(--muted);font-size:13px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.steps div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;font-size:14px;color:var(--muted)}
+.steps div::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:28px;height:28px;border-radius:9px;background:var(--grad);color:#05101A;font:900 14px Orbitron;margin-bottom:6px}
+.steps b{color:var(--text)}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.contact .t{flex:1 1 260px}
+footer{color:var(--dim);font-size:13px;padding:18px 0 26px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+footer b{color:var(--amber)}
+.note{font-size:12px;color:var(--dim)}
+@media (max-width:900px){.hero{grid-template-columns:1fr}.phone{display:none}.tiers{grid-template-columns:1fr}.grid,.steps{grid-template-columns:1fr 1fr}nav .links{display:none}}
+@media (max-width:480px){.grid,.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="#"><img src="nexops-icon.svg" alt=""><span class="word">NEX<span>OPS</span></span></a>
+    <div class="links"><a href="#download">Download</a><a href="#features">Features</a><a href="#license">License</a><a href="#contact">Rabta</a></div>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <div class="tag">FTTH · ISP · CABLE STOCK MANAGEMENT</div>
+      <h1><span class="word">NEX<span>OPS</span></span></h1>
+      <p class="lead">ONT, STB, router, drop cable loops, patch cords — har piece ka hisaab. Stock In, Use, Complaint, Recovery, Transfers, faulty devices aur reports. Android + Windows, internet ke baghair bhi.</p>
+      <div class="cta">
+        <a class="btn primary" href="#download">⬇ Download</a>
+        <a class="btn" id="waTop" href="#contact">WhatsApp par poochein</a>
+      </div>
+    </div>
+    <div class="phone" aria-hidden="true">
+      <div class="hd"><span class="word">NEX<span>OPS</span></span></div>
+      <div class="row">Huawei ONT <b>42 pcs</b></div>
+      <div class="row">Drop cable 1F <b>1,850 m</b></div>
+      <div class="row">Patch cord <b>120 pcs</b></div>
+      <div class="row">STB <b>18 pcs</b></div>
+      <div class="bar"></div>
+      <div class="row">Loop A · 1000 → 1300 <b>212 m</b></div>
+      <div class="row">Complaint · CID 4521 <b>✓</b></div>
+      <div class="row">Recovery · 2 device <b>✓</b></div>
+    </div>
+  </header>
+
+  <section id="download">
+    <h2>Download</h2>
+    <p class="sub">Apne kaam ke hisaab se chunein. Har version pehle <b>7 din free trial</b>, phir license key.</p>
+    <div class="tiers">
+      <div class="tier">
+        <span class="n">01</span>
+        <h3>Akela (single use)</h3>
+        <p>Apna store / kaam khud sambhalte hain — ek hi jagah, ek hi device.</p>
+        <ul><li>Sirf phone ya sirf PC</li><li>Internet / server nahi chahiye</li><li>Excel report + backup</li></ul>
+        <div class="dl">
+          <a class="btn primary dl-apk" href="#">📱 Android APK</a>
+          <a class="btn dl-win" href="#">💻 Windows (PC)</a>
+          <span class="note">APK: pehli dafa "Akela" chunein · PC setup: "Sirf main"</span>
+        </div>
+      </div>
+      <div class="tier hot">
+        <span class="chip">Dukaan / chhota ISP</span>
+        <span class="n">02</span>
+        <h3>Office network (4–10 log)</h3>
+        <p>Admin <b>PC ya Android phone</b> — staff ke phones usi WiFi / hotspot par jurte hain. Internet zaroori nahi.</p>
+        <ul><li>Admin PC (EXE) ya admin phone (APK &gt; Team admin)</li><li>Staff ka data unke phone mein bhi, admin ke paas bhi</li><li>Issue / transfer + accept</li><li>Phone approval, PIN lock, encrypted</li></ul>
+        <div class="dl">
+          <a class="btn primary dl-win" href="#">💻 Office PC (server)</a>
+          <a class="btn dl-apk" href="#">📱 Staff ke liye APK</a>
+          <span class="note">Admin PC: setup "Team" · Admin phone: APK &gt; "Team admin" · Staff: "Company / team" → QR scan</span>
+        </div>
+      </div>
+      <div class="tier">
+        <span class="n">03</span>
+        <h3>Companies (online) — jald</h3>
+        <p>Kai branches, field staff kahin se bhi — internet par. Hum aap ka account bana kar dete hain.</p>
+        <ul><li>Owner, Admin / Supervisor, staff</li><li>Har jagah se login (web + APK)</li><li>Monthly plan</li></ul>
+        <div class="dl">
+          <a class="btn primary wa-company" href="#contact">WhatsApp par rabta</a>
+          <span class="note">Online version jald aa raha hai — abhi offline (WiFi) version istemal karein.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2>Kya kya hai</h2>
+    <p class="sub">FTTH / cable operators ke rozana ke kaam ke liye banaya gaya.</p>
+    <div class="grid">
+      <div class="f"><b>SN / MAC tracking</b><span>Har ONT / STB ka serial aur MAC — scan ya likh kar.</span></div>
+      <div class="f"><b>Cable loops</b><span>Drum / loop readings se meter khud — bacha hua bhi.</span></div>
+      <div class="f"><b>Use · Complaint</b><span>Customer ID, ticket, naya lagaya + purana nikala.</span></div>
+      <div class="f"><b>Recovery · Faulty</b><span>Connection utra, devices wapis — theek ya faulty.</span></div>
+      <div class="f"><b>Photo Scan</b><span>Label ki photo se SN / MAC khud parh leta hai.</span></div>
+      <div class="f"><b>Scanner gun</b><span>USB / Bluetooth barcode scanner aur phone camera.</span></div>
+      <div class="f"><b>Reports</b><span>Stock, ledger, customer history — Print, PDF, Excel.</span></div>
+      <div class="f"><b>Hifazat</b><span>PIN / fingerprint, encrypted sync, phone approval.</span></div>
+    </div>
+  </section>
+
+  <section id="license">
+    <h2>Trial aur license</h2>
+    <p class="sub">Pehle 7 din poora version free. Phir:</p>
+    <div class="steps">
+      <div><b>Machine ID</b> — APK: Menu &gt; License · PC: About &gt; License. Copy karein.</div>
+      <div><b>WhatsApp</b> — Machine ID aur apna / company ka naam WSNex ko bhejein.</div>
+      <div><b>Key</b> — WSNex aap ko license key bhejega (sirf isi device ke liye).</div>
+      <div><b>Activate</b> — Key paste karke ACTIVATE. Data pehle jaisa mehfooz.</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <div class="t"><h2>WSNex se rabta</h2><p class="sub" style="margin:0">License, online version, ya apne kaam ke mutabiq software — WhatsApp karein.</p></div>
+      <a class="btn primary" id="wa" href="https://wa.me/923396258977?text=Assalam%20o%20Alaikum%2C%20NexOps%20ke%20baare%20mein">WhatsApp 0339 6258977</a>
+      <a class="btn" href="mailto:rskacademy159@gmail.com?subject=NexOps">rskacademy159@gmail.com</a>
+    </div>
+  </section>
+
+  <footer><span>© <span id="yr"></span> NexOps · Developed by <b>WSNex</b></span><a href="https://wsnex.github.io/">wsnex.github.io</a></footer>
+</div>
+<script>
+(function () {
+  // Downloads isi repo ki "latest" release se (GitHub khud APK + EXE banata hai)
+  var host = location.hostname, owner = 'wsnex', repo = 'nexops';
+  if (/\.github\.io$/.test(host)) {
+    owner = host.split('.')[0];
+    var seg = location.pathname.split('/').filter(Boolean)[0];
+    repo = (seg && seg.indexOf('.') < 0) ? seg : host;   // nexops.github.io -> repo "nexops.github.io"
+  }
+  var base = 'https://github.com/' + owner + '/' + repo + '/releases/latest/download/';
+  document.querySelectorAll('.dl-apk').forEach(function (a) { a.href = base + 'NexOps.apk'; });
+  document.querySelectorAll('.dl-win').forEach(function (a) { a.href = base + 'NexOps-Windows.zip'; });
+  var wa = document.getElementById('wa').href;
+  document.getElementById('waTop').href = wa;
+  document.querySelectorAll('.wa-company').forEach(function (a) {
+    a.href = 'https://wa.me/923396258977?text=' + encodeURIComponent('Assalam o Alaikum, NexOps online (company) version ke baare mein');
+  });
+  document.getElementById('yr').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
