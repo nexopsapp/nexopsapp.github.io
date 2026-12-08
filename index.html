@@ -20,8 +20,8 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"NexOps","applicationCategory":"BusinessApplication",
  "operatingSystem":"Android, Windows","description":"FTTH / ISP stock management: ONT, STB, fiber cable loops, complaints, recovery, staff transfers. Works offline on office WiFi with admin PC or admin Android phone.",
- "url":"https://nexopsapp.github.io/","softwareVersion":"3.3",
- "offers":{"@type":"Offer","price":"0","priceCurrency":"PKR","description":"7 days free trial, then license"},
+ "url":"https://nexopsapp.github.io/","softwareVersion":"3.4",
+ "offers":[{"@type":"Offer","name":"Akela (single use)","price":"3000","priceCurrency":"PKR"},{"@type":"Offer","name":"Office network (admin + 10 users)","price":"12000","priceCurrency":"PKR"}],
  "author":{"@type":"Organization","name":"WSNex"}}
 </script>
 <link rel="icon" href="nexops-icon.svg">
@@ -66,6 +66,9 @@ h2{font:700 24px Orbitron,sans-serif;margin-bottom:4px}
 .tier ul{list-style:none;display:flex;flex-direction:column;gap:4px;font-size:14px}
 .tier li::before{content:"› ";color:var(--cyan);font-weight:700}
 .tier .dl{display:flex;flex-direction:column;gap:8px;margin-top:auto;padding-top:6px}
+.tier .price{font:900 22px Orbitron,sans-serif;color:var(--text)} .tier .price small{font:600 12px "Chakra Petch",sans-serif;color:var(--muted)}
+.buy{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:14px;color:var(--muted)}
+.buy b{color:var(--text)}
 .tier.hot{border-color:rgba(34,211,238,.45);box-shadow:0 0 0 1px rgba(34,211,238,.15) inset}
 .chip{display:inline-block;font-size:11px;font-weight:700;padding:3px 8px;border-radius:99px;background:#13213A;color:var(--cyan);align-self:flex-start}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
@@ -121,6 +124,7 @@ footer b{color:var(--amber)}
       <div class="tier">
         <span class="n">01</span>
         <h3>Akela (single use)</h3>
+        <div class="price">Rs 3,000 <small>ek dafa · lifetime</small></div>
         <p>Apna store / kaam khud sambhalte hain — ek hi jagah, ek hi device.</p>
         <ul><li>Sirf phone ya sirf PC</li><li>Internet / server nahi chahiye</li><li>Excel report + backup</li></ul>
         <div class="dl">
@@ -133,6 +137,7 @@ footer b{color:var(--amber)}
         <span class="chip">Dukaan / chhota ISP</span>
         <span class="n">02</span>
         <h3>Office network (4–10 log)</h3>
+        <div class="price">Rs 12,000 <small>ek dafa · admin + 10 users</small></div>
         <p>Admin <b>PC ya Android phone</b> — staff ke phones usi WiFi / hotspot par jurte hain. Internet zaroori nahi.</p>
         <ul><li>Admin PC (EXE) ya admin phone (APK &gt; Team admin)</li><li>Staff ka data unke phone mein bhi, admin ke paas bhi</li><li>Issue / transfer + accept</li><li>Phone approval, PIN lock, encrypted</li></ul>
         <div class="dl">
@@ -144,6 +149,7 @@ footer b{color:var(--amber)}
       <div class="tier">
         <span class="n">03</span>
         <h3>Companies (online) — jald</h3>
+        <div class="price">Monthly <small>har branch · jald aa raha</small></div>
         <p>Kai branches, field staff kahin se bhi — internet par. Hum aap ka account bana kar dete hain.</p>
         <ul><li>Owner, Admin / Supervisor, staff</li><li>Har jagah se login (web + APK)</li><li>Monthly plan</li></ul>
         <div class="dl">
@@ -152,6 +158,9 @@ footer b{color:var(--amber)}
         </div>
       </div>
     </div>
+    <div class="buy"><b>Kaise khareedein:</b> app install karein (7 din free) → License page par <b>Machine ID</b> copy karein → WhatsApp
+      <a href="https://wa.me/923396258977">0339-6258977</a> par bhejein → payment (Easypaisa / JazzCash / bank) → aap ko <b>license key</b> mil jayegi.
+      Zyada users: Rs 500 fi user. 1 saal ki updates free.</div>
   </section>
 
   <section id="features">
