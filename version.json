@@ -1,7 +1,7 @@
 {
- "version": "4.3",
- "build": 19,
- "notes": "Update ab Android Download Manager se: screen lock ho ya doosri app khuli ho, download chalta rehta hai; net toote to khud wahin se. Date range report (entries + stock opening / closing).",
+ "version": "4.4",
+ "build": 20,
+ "notes": "Background sync: app band / screen lock ho tab bhi sync aur team server chalte hain. Door wale Team Admin internet se (free) Super Admin tak. Sync file: net na ho to WhatsApp se data.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
