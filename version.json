@@ -1,0 +1,7 @@
+{
+ "version": "8.1",
+ "build": 57,
+ "notes": "Kaam report: Export (Excel / PDF) - har bande ka khulasa + har kaam ek line (tareekh se-tak, team ke hisaab se). Bande ke kaam ke page par bhi export.",
+ "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
+ "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
+}
