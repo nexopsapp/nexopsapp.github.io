@@ -1,4 +1,7 @@
-{"version": "4.0", "build": 16,
- "notes": "P2P (staff -> Team Admin -> Super Admin), 'team bana sakta hai' ijazat, Kaam report (date range), naya saaf design (Simple / Neon, Light / Dark).",
+{
+ "version": "4.1",
+ "build": 17,
+ "notes": "Products ab sirf Super Admin register / badal / hata sakta hai. Admin ya staff naya product banaye to Super Admin ke paas request jati hai - wo Approve ya Reject karta hai.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
- "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"}
+ "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
+}
