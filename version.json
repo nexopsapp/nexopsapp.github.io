@@ -1,0 +1,7 @@
+{
+ "version": "9.5",
+ "build": 71,
+ "notes": "SN / MAC theek karein: Device (ONT / STB), purana SN aur MAC alag dikhte hain, neeche Naya SN / Naya MAC. App khud pehchanti hai (MAC 12 harf, colon khud) - MAC ke khane mein likha SN khud SN mein. Purana aisa data khud theek. Darkhwastein: Manzoor / Wapis ke baad list foran taza.",
+ "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
+ "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
+}
