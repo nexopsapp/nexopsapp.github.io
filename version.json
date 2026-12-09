@@ -1,0 +1,7 @@
+{
+ "version": "6.9",
+ "build": 45,
+ "notes": "License: phone ka Machine ID ab pakka save rehta hai - update ke baad license dobara nahi maangegi (purani dono keys chalti hain).",
+ "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
+ "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
+}
