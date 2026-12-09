@@ -1,0 +1,7 @@
+{
+ "version": "5.7",
+ "build": 33,
+ "notes": "Search: likhte hi neeche nateeje (hissa likhne se bhi), ghalat number par 'Shayad ye?' wala ID. Har list mein dhoondne ka khana (team ka kaam, entries, products, phones). Purane data ke Customer ID / mobile se '.0' khud hat jata hai. Update atakne par khud dobara + battery bachat (5.6 wala).",
+ "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
+ "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
+}

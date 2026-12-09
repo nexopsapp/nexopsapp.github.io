@@ -1,0 +1,22 @@
+# NexOps downloads: ye branch (dist) push ho to APK + Windows "latest" release mein chale jate hain.
+name: Publish NexOps release
+on:
+  push:
+    branches: ["dist"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat NexOps.apk.part* > NexOps.apk
+          echo "$(cat NexOps.apk.sha256)  NexOps.apk" | sha256sum -c -
+          gh release delete nexops-latest --yes --cleanup-tag || true
+          gh release create nexops-latest NexOps.apk NexOps-Windows.zip version.json --latest \
+            --title "NexOps v5.7" --notes "NexOps offline (WiFi / LAN): Android APK + Windows PC. 7 din free trial. Developed by WSNex."
