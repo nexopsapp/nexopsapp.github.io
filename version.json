@@ -1,7 +1,7 @@
 {
- "version": "4.2",
- "build": 18,
- "notes": "Report / Backup: date range report. Entries kaam ki qism se (New Connection, Complaint, Relocation...). Stock: ek ya saare products - opening, aaya, use, wapis, closing (kul ya rozana).",
+ "version": "4.3",
+ "build": 19,
+ "notes": "Update ab Android Download Manager se: screen lock ho ya doosri app khuli ho, download chalta rehta hai; net toote to khud wahin se. Date range report (entries + stock opening / closing).",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
