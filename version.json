@@ -1,7 +1,7 @@
 {
- "version": "4.1",
- "build": 17,
- "notes": "Products ab sirf Super Admin register / badal / hata sakta hai. Admin ya staff naya product banaye to Super Admin ke paas request jati hai - wo Approve ya Reject karta hai.",
+ "version": "4.2",
+ "build": 18,
+ "notes": "Report / Backup: date range report. Entries kaam ki qism se (New Connection, Complaint, Relocation...). Stock: ek ya saare products - opening, aaya, use, wapis, closing (kul ya rozana).",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
