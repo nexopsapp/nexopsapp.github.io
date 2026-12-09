@@ -28,27 +28,35 @@
 <link rel="icon" href="nexops-icon.svg">
 <link rel="apple-touch-icon" href="icon-192.png">
 <style>
-:root{--bg:#F6F5F1;--card:#FFFFFF;--card2:#F1EFE9;--line:#E2DED5;--text:#1F2328;--muted:#5B6168;--dim:#858B92;
-  --acc:#0F766E;--acc2:#115E59;--accbg:#E3F1EF;--amber:#B45309;--shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.04)}
-html.dark{--bg:#15171A;--card:#1D2024;--card2:#24282D;--line:#30353B;--text:#E8E6E1;--muted:#A3A8AE;--dim:#7D838A;
-  --acc:#2DB3A4;--acc2:#5CCFC2;--accbg:#1E3532;--amber:#E0A458;--shadow:none}
+:root{--bg:#F6F5F1;--alt:#EEECE6;--card:#FFFFFF;--card2:#F1EFE9;--line:#E2DED5;--text:#1F2328;--muted:#5B6168;--dim:#858B92;
+  --acc:#0F766E;--acc2:#115E59;--accbg:#E3F1EF;--shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.04)}
+html.dark{--bg:#15171A;--alt:#1A1C20;--card:#212428;--card2:#282C31;--line:#32373D;--text:#E8E6E1;--muted:#A3A8AE;--dim:#7D838A;
+  --acc:#2DB3A4;--acc2:#5CCFC2;--accbg:#1E3532;--shadow:none}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font:16px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;transition:background .2s,color .2s}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{background:var(--bg);color:var(--text);font:16px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
 a{color:var(--acc);text-decoration:none} a:hover{text-decoration:underline}
 .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
-nav{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:12px;height:56px}
 nav .brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:19px;color:var(--text)}
-nav .brand:hover{text-decoration:none} nav .brand img{width:30px;height:30px}
+nav .brand:hover{text-decoration:none} nav .brand img{width:28px;height:28px}
 nav .links{margin-left:auto;display:flex;gap:18px;font-size:15px}
 nav .links a{color:var(--muted)} nav .links a:hover{color:var(--text);text-decoration:none}
-.mode{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:8px;padding:6px 10px;font:inherit;font-size:14px;cursor:pointer}
-.hero{padding:26px 0 14px;display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center}
-.tag{font-size:13px;color:var(--acc);font-weight:600}
+.mode{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:8px;padding:5px 10px;font:inherit;font-size:14px;cursor:pointer}
+section{padding:30px 0;border-bottom:1px solid var(--line)}
+section.alt{background:var(--alt)}
+.eyebrow{font-size:13px;color:var(--acc);font-weight:600;text-transform:uppercase;letter-spacing:.6px}
 h1{font-size:clamp(28px,4.6vw,42px);line-height:1.15;font-weight:700;margin:4px 0 8px;letter-spacing:-.5px}
+h2{font-size:25px;font-weight:700;letter-spacing:-.3px;margin:2px 0 2px}
+h3{font-size:17px;font-weight:700}
+.sub{color:var(--muted);margin-bottom:14px;max-width:680px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center}
 .lead{color:var(--muted);font-size:17px;max-width:560px}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:9px;font-weight:600;font-size:15px;border:1px solid var(--line);color:var(--text);background:var(--card)}
+.facts{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:14px;color:var(--muted)}
+.facts span::before{content:"✓ ";color:var(--acc);font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 16px;border-radius:9px;font-weight:600;font-size:15px;border:1px solid var(--line);color:var(--text);background:var(--card)}
 .btn:hover{text-decoration:none;border-color:var(--dim)}
 .btn.primary{background:var(--acc);border-color:var(--acc);color:#fff}
 html.dark .btn.primary{color:#0E1514}
@@ -58,155 +66,231 @@ html.dark .btn.primary{color:#0E1514}
 .phone .hd small{color:var(--dim);font-weight:400}
 .phone .row{background:var(--card2);border-radius:8px;padding:7px 10px;font-size:13px;display:flex;justify-content:space-between}
 .phone .row b{color:var(--acc)} .phone .sep{font-size:11px;color:var(--dim);margin-top:4px}
-section{padding:18px 0}
-h2{font-size:23px;font-weight:700;margin-bottom:2px;letter-spacing:-.3px}
-.sub{color:var(--muted);margin-bottom:12px}
-.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.tier{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:7px;box-shadow:var(--shadow)}
-.tier h3{font-size:18px}
-.tier p{color:var(--muted);font-size:14px}
-.tier ul{list-style:none;display:flex;flex-direction:column;gap:3px;font-size:14px}
-.tier li{padding-left:18px;position:relative}
-.tier li::before{content:"✓";position:absolute;left:0;color:var(--acc);font-weight:700}
-.tier .dl{display:flex;flex-direction:column;gap:7px;margin-top:auto;padding-top:6px}
-.tier .price{font-size:22px;font-weight:700} .tier .price small{font-size:13px;font-weight:400;color:var(--muted)}
-.tier.hot{border:2px solid var(--acc)}
-.chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--accbg);color:var(--acc);align-self:flex-start}
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.card p{color:var(--muted);font-size:14px;margin-top:3px}
+.card .ic{font-size:22px;line-height:1;margin-bottom:6px}
+.card .go{display:inline-block;margin-top:8px;font-size:14px;font-weight:600}
+.plan{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:start}
+.price{font-size:30px;font-weight:700;margin:6px 0 2px} .price small{font-size:14px;font-weight:400;color:var(--muted)}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--accbg);color:var(--acc)}
 .chip.soon{background:var(--card2);color:var(--muted)}
-.buy{margin-top:12px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;padding:11px 14px;font-size:14px;color:var(--muted)}
-.buy b{color:var(--text)}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.f{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
-.f b{display:block;margin-bottom:1px;font-size:15px} .f span{color:var(--muted);font-size:13.5px}
+ul.ok{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:5px 18px;font-size:14.5px}
+ul.ok.one{grid-template-columns:1fr}
+ul.ok li{padding-left:20px;position:relative}
+ul.ok li::before{content:"✓";position:absolute;left:0;color:var(--acc);font-weight:700}
+.side{display:flex;flex-direction:column;gap:8px}
+.side .note{margin-top:2px}
+.setup{counter-reset:s;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--muted)}
+.setup li{display:flex;gap:9px;align-items:flex-start}
+.setup li::before{counter-increment:s;content:counter(s);flex:0 0 22px;height:22px;border-radius:50%;background:var(--accbg);color:var(--acc);font-weight:700;font-size:12px;display:grid;place-items:center;margin-top:1px}
+.setup b{color:var(--text)}
+.roles{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0 2px;font-size:14px}
+.roles span{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-weight:600}
+.roles i{color:var(--dim);font-style:normal}
+.fgroups{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.fgroups h3{font-size:15px;margin-bottom:6px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.fgroups ul{list-style:none;font-size:14px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+.compare{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14.5px}
+.compare th,.compare td{padding:8px 12px;border-bottom:1px solid var(--line);text-align:left}
+.compare th{background:var(--card2);font-weight:600}
+.compare td:not(:first-child),.compare th:not(:first-child){text-align:center;width:22%}
+.compare .y{color:var(--acc);font-weight:700} .compare .n{color:var(--dim)}
+.compare tr:last-child td{border-bottom:0}
 .steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 .steps div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--muted)}
 .steps div::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--accbg);color:var(--acc);font-weight:700;font-size:14px;margin-bottom:5px}
 .steps b{color:var(--text)}
-.contact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.contact .t{flex:1 1 260px}
-footer{color:var(--dim);font-size:13px;padding:16px 0 24px;margin-top:8px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.payline{margin-top:10px;font-size:14px;color:var(--muted)}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+details summary{cursor:pointer;font-weight:600}
+details p{color:var(--muted);font-size:14.5px;margin-top:6px}
+.contact{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.contact .t{flex:1 1 280px}
+footer{color:var(--dim);font-size:13px;padding:16px 0 24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 footer b{color:var(--text)}
 .note{font-size:12.5px;color:var(--dim)}
-@media (max-width:900px){.hero{grid-template-columns:1fr}.phone{display:none}.tiers{grid-template-columns:1fr}.grid,.steps{grid-template-columns:1fr 1fr}nav .links{display:none}nav .mode{margin-left:auto}}
-@media (max-width:480px){.grid,.steps{grid-template-columns:1fr}}
+@media (max-width:900px){.hero,.plan{grid-template-columns:1fr}.phone{display:none}.who{grid-template-columns:1fr}.fgroups,.steps{grid-template-columns:1fr 1fr}nav .links{display:none}nav .mode{margin-left:auto}}
+@media (max-width:520px){.fgroups,.steps,ul.ok{grid-template-columns:1fr}.compare th,.compare td{padding:7px 8px}}
 </style>
 <script>try{var m=localStorage.getItem('nx_site_mode');if(m==='dark'||(!m&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>
 </head>
 <body>
-<div class="wrap">
-  <nav>
-    <a class="brand" href="#"><img src="nexops-icon.svg" alt="">NexOps</a>
-    <div class="links"><a href="#download">Download</a><a href="#features">Features</a><a href="#license">License</a><a href="#contact">Rabta</a></div>
-    <button class="mode" id="mode" type="button" aria-label="Light / Dark">🌙 Dark</button>
-  </nav>
+<header class="top"><div class="wrap"><nav>
+  <a class="brand" href="#"><img src="nexops-icon.svg" alt="">NexOps</a>
+  <div class="links"><a href="#akela">Akela</a><a href="#office">Office</a><a href="#features">Features</a><a href="#buy">Khareedein</a><a href="#faq">Sawal</a><a href="#contact">Rabta</a></div>
+  <button class="mode" id="mode" type="button" aria-label="Light / Dark">🌙 Dark</button>
+</nav></div></header>
 
-  <header class="hero">
+<section><div class="wrap hero">
+  <div>
+    <div class="eyebrow">FTTH / ISP stock ka hisaab</div>
+    <h1>Har ONT, har meter cable — ek jagah, saaf hisaab.</h1>
+    <p class="lead">ONT, STB, router, drop cable loops, patch cords — har piece ka hisaab. Stock In, connection, complaint, recovery, transfer aur reports. Android + Windows, internet ke baghair bhi.</p>
+    <div class="cta"><a class="btn primary" href="#who">Download — 7 din free</a><a class="btn" id="waTop" href="#contact">WhatsApp par poochein</a></div>
+    <div class="facts"><span>Offline — WiFi / hotspot</span><span>Android + Windows</span><span>Ek dafa ki qeemat</span><span>Urdu / Roman aasan</span></div>
+  </div>
+  <div class="phone" aria-hidden="true">
+    <div class="hd">Stock <small>aaj</small></div>
+    <div class="row">Huawei ONT <b>42 pcs</b></div>
+    <div class="row">Drop cable 1F <b>1,850 m</b></div>
+    <div class="row">Patch cord <b>120 pcs</b></div>
+    <div class="row">STB <b>18 pcs</b></div>
+    <div class="sep">Aaj ka kaam</div>
+    <div class="row">Connection · Citi Housing <b>Ali</b></div>
+    <div class="row">Complaint · CID 4521 <b>✓</b></div>
+    <div class="row">Recovery · 2 device <b>✓</b></div>
+  </div>
+</div></section>
+
+<section class="alt" id="who"><div class="wrap">
+  <div class="eyebrow">Shuru kahan se karein</div>
+  <h2>Aap ka kaam kaisa hai?</h2>
+  <p class="sub">Teen raaste hain — apne hisaab se chunein. Neeche har ek ki poori tafseel hai.</p>
+  <div class="who">
+    <div class="card"><div class="ic">👤</div><h3>Akela kaam karta hoon</h3><p>Ek banda, ek phone ya ek PC. Apna stock aur apne connections.</p><a class="go" href="#akela">Akela plan dekhein →</a></div>
+    <div class="card"><div class="ic">🏢</div><h3>Office / chhota ISP</h3><p>Admin + 4–10 log. Staff ke phones office WiFi par admin se jurte hain.</p><a class="go" href="#office">Office plan dekhein →</a></div>
+    <div class="card"><div class="ic">🌐</div><h3>Kai branches (online)</h3><p>Field staff kahin se bhi internet par. Monthly plan.</p><a class="go" href="#online">Online — jald →</a></div>
+  </div>
+</div></section>
+
+<section id="akela"><div class="wrap plan">
+  <div>
+    <div class="eyebrow">Plan 1</div>
+    <h2>Akela (single use)</h2>
+    <p class="sub">Apna store / kaam khud sambhalte hain — ek hi jagah, ek hi device. Sab kuch aap ke haath mein, kisi approval ki zaroorat nahi.</p>
+    <ul class="ok">
+      <li>Sirf phone ya sirf PC — server nahi</li>
+      <li>Apne products khud banayein / badlein / hatayein</li>
+      <li>Connection form: naam, ID, package, area, DC / FAT, GPS, power</li>
+      <li>SN / MAC scan — ONT ya STB khud pehchane</li>
+      <li>Search: SN, MAC ya customer se poori history</li>
+      <li>Purana data import, opening stock tareekh ke saath</li>
+      <li>Hafte mein ek dafa khud backup</li>
+      <li>Excel / PDF reports</li>
+      <li>Light / Dark aur rang apni pasand ke</li>
+      <li>App ke andar se update — data wahin</li>
+    </ul>
+  </div>
+  <div class="card side">
+    <div class="price">Rs 3,000 <small>ek dafa · lifetime</small></div>
+    <a class="btn primary dl-apk" href="#">Android APK</a>
+    <a class="btn dl-win" href="#">Windows (PC)</a>
+    <ol class="setup" style="margin-top:6px">
+      <li><span><b>Install</b> karein (7 din free)</span></li>
+      <li><span>APK: pehli dafa <b>"Akela"</b> chunein · PC setup: <b>"Sirf main"</b></span></li>
+      <li><span>Products aur opening stock daalein — kaam shuru</span></li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="alt" id="office"><div class="wrap">
+  <div class="plan">
     <div>
-      <div class="tag">FTTH / ISP stock ka hisaab</div>
-      <h1>Har ONT, har meter cable — ek jagah, saaf hisaab.</h1>
-      <p class="lead">ONT, STB, router, drop cable loops, patch cords — har piece ka hisaab. Stock In, Use, Complaint, Recovery, Transfers, faulty devices aur reports. Android + Windows, internet ke baghair bhi.</p>
-      <div class="cta">
-        <a class="btn primary" href="#download">Download — 7 din free</a>
-        <a class="btn" id="waTop" href="#contact">WhatsApp par poochein</a>
-      </div>
+      <div class="eyebrow">Plan 2 · Dukaan / chhota ISP</div>
+      <h2>Office network (4–10 log)</h2>
+      <p class="sub">Admin <b>PC ya Android phone</b> — staff ke phones usi WiFi / hotspot par jurte hain. Internet zaroori nahi. Akela wala sab kuch, aur team ka poora nizaam:</p>
+      <ul class="ok">
+        <li>Admin PC (EXE) ya admin phone (APK)</li>
+        <li>Har team sirf apna data dekhe</li>
+        <li>Staff → Team Admin → Super Admin data (WiFi / P2P)</li>
+        <li>Naya product sirf Super Admin ki approval se</li>
+        <li>Kaam report: kis ne kitne connection / complaint</li>
+        <li>Issue / transfer + accept</li>
+        <li>Phone QR se register, admin approve kare</li>
+        <li>Staff ka data uske phone mein bhi, admin ke paas bhi</li>
+        <li>PIN / fingerprint lock, encrypted sync</li>
+        <li>Super Admin apna role kisi ko de sakta hai</li>
+      </ul>
     </div>
-    <div class="phone" aria-hidden="true">
-      <div class="hd">Stock <small>aaj</small></div>
-      <div class="row">Huawei ONT <b>42 pcs</b></div>
-      <div class="row">Drop cable 1F <b>1,850 m</b></div>
-      <div class="row">Patch cord <b>120 pcs</b></div>
-      <div class="row">STB <b>18 pcs</b></div>
-      <div class="sep">Aaj ka kaam</div>
-      <div class="row">Connection · Citi Housing <b>Ali</b></div>
-      <div class="row">Complaint · CID 4521 <b>✓</b></div>
-      <div class="row">Recovery · 2 device <b>✓</b></div>
+    <div class="card side">
+      <span class="chip" style="align-self:flex-start">Sab se zyada istemal</span>
+      <div class="price">Rs 12,000 <small>ek dafa · admin + 10 users</small></div>
+      <span class="note" style="margin-top:-4px">Zyada users: Rs 500 fi user</span>
+      <a class="btn primary dl-win" href="#">Office PC (server)</a>
+      <a class="btn dl-apk" href="#">Admin phone / staff APK</a>
+      <ol class="setup" style="margin-top:6px">
+        <li><span>Admin PC: setup <b>"Team"</b> · ya admin phone: APK &gt; <b>"Team admin"</b></span></li>
+        <li><span>Users banayein — <b>Admin</b> ya <b>Staff</b>, "team bana sakta hai" tick</span></li>
+        <li><span>Staff: APK &gt; <b>"Company / team"</b> → admin ka QR scan</span></li>
+      </ol>
     </div>
-  </header>
+  </div>
+  <div class="roles"><span>Super Admin (aap)</span><i>→</i><span>Team Admin</span><i>→</i><span>Staff</span><i style="margin-left:6px">· har level sirf apne neeche walon ka data dekhta hai</i></div>
+</div></section>
 
-  <section id="download">
-    <h2>Download</h2>
-    <p class="sub">Apne kaam ke hisaab se chunein. Har version pehle <b>7 din free trial</b>, phir license key.</p>
-    <div class="tiers">
-      <div class="tier">
-                <h3>Akela (single use)</h3>
-        <div class="price">Rs 3,000 <small>ek dafa · lifetime</small></div>
-        <p>Apna store / kaam khud sambhalte hain — ek hi jagah, ek hi device.</p>
-        <ul><li>Sirf phone ya sirf PC — internet / server nahi chahiye</li><li>Apne products khud banayein, edit / delete karein</li><li>Connection form: naam, ID, package, area, DC / FAT, GPS, power</li><li>SN / MAC scan — ONT ya STB khud pehchane</li><li>Search: SN, MAC ya customer se poori history</li><li>Purana data import, opening stock tareekh ke saath</li><li>Hafte mein ek dafa khud backup + Excel report</li><li>App ke andar se update — data wahin rehta hai</li></ul>
-        <div class="dl">
-          <a class="btn primary dl-apk" href="#">Android APK</a>
-          <a class="btn dl-win" href="#">Windows (PC)</a>
-          <span class="note">APK: pehli dafa "Akela" chunein · PC setup: "Sirf main"</span>
-        </div>
-      </div>
-      <div class="tier hot">
-        <span class="chip">Dukaan / chhota ISP</span>
-                <h3>Office network (4–10 log)</h3>
-        <div class="price">Rs 12,000 <small>ek dafa · admin + 10 users</small></div>
-        <p>Admin <b>PC ya Android phone</b> — staff ke phones usi WiFi / hotspot par jurte hain. Internet zaroori nahi.</p>
-        <ul><li>Akela wala sab kuch, aur:</li><li>Admin PC (EXE) ya admin phone (APK &gt; Team admin)</li><li>Super Admin → Team Admin → staff — har team sirf apna data dekhe</li><li>Staff → Team Admin → Super Admin, same WiFi / P2P se data</li><li>Naya product sirf Super Admin ki approval se</li><li>Kaam report: tareekh ke hisaab se kis ne kitne connection / complaint</li><li>Issue / transfer + accept, phone QR se register</li><li>Phone approval, PIN lock, encrypted</li></ul>
-        <div class="dl">
-          <a class="btn primary dl-win" href="#">Office PC (server)</a>
-          <a class="btn dl-apk" href="#">Staff ke liye APK</a>
-          <span class="note">Admin PC: setup "Team" · Admin phone: APK &gt; "Team admin" · Staff: "Company / team" → QR scan</span>
-        </div>
-      </div>
-      <div class="tier">
-                <span class="chip soon">Jald aa raha</span>
-        <h3>Companies (online)</h3>
-        <div class="price">Monthly <small>har branch · jald aa raha</small></div>
-        <p>Kai branches, field staff kahin se bhi — internet par. Hum aap ka account bana kar dete hain.</p>
-        <ul><li>Owner, Admin / Supervisor, staff</li><li>Har jagah se login (web + APK)</li><li>Monthly plan</li></ul>
-        <div class="dl">
-          <a class="btn primary wa-company" href="#contact">WhatsApp par rabta</a>
-          <span class="note">Online version jald aa raha hai — abhi offline (WiFi) version istemal karein.</span>
-        </div>
-      </div>
-    </div>
-    <div class="buy"><b>Kaise khareedein:</b> app install karein (7 din free) → License page par <b>Machine ID</b> copy karein → WhatsApp
-      <a href="https://wa.me/923396258977">0339-6258977</a> par bhejein → payment (Easypaisa / JazzCash / bank) → aap ko <b>license key</b> mil jayegi.
-      Zyada users: Rs 500 fi user. 1 saal ki updates free.</div>
-  </section>
+<section id="online"><div class="wrap plan">
+  <div>
+    <div class="eyebrow">Plan 3</div>
+    <h2>Companies (online) <span class="chip soon" style="vertical-align:middle">Jald aa raha</span></h2>
+    <p class="sub">Kai branches, field staff kahin se bhi — internet par. Hum aap ka account bana kar dete hain.</p>
+    <ul class="ok one"><li>Owner, Admin / Supervisor, staff</li><li>Har jagah se login (web + APK)</li><li>Monthly plan, har branch</li></ul>
+  </div>
+  <div class="card side">
+    <div class="price">Monthly <small>har branch</small></div>
+    <a class="btn primary wa-company" href="#contact">WhatsApp par rabta</a>
+    <span class="note">Abhi offline (WiFi) version istemal karein.</span>
+  </div>
+</div></section>
 
-  <section id="features">
-    <h2>Kya kya hai</h2>
-    <p class="sub">FTTH / cable operators ke rozana ke kaam ke liye banaya gaya.</p>
-    <div class="grid">
-      <div class="f"><b>SN / MAC tracking</b><span>Har ONT / STB ka serial aur MAC — scan ya likh kar.</span></div>
-      <div class="f"><b>Cable loops</b><span>Drum / loop readings se meter khud — bacha hua bhi.</span></div>
-      <div class="f"><b>Use · Complaint</b><span>Customer ID, ticket, naya lagaya + purana nikala.</span></div>
-      <div class="f"><b>Recovery · Faulty</b><span>Connection utra, devices wapis — theek ya faulty.</span></div>
-      <div class="f"><b>Photo Scan</b><span>Label ki photo se SN / MAC khud parh leta hai.</span></div>
-      <div class="f"><b>Scanner gun</b><span>USB / Bluetooth barcode scanner aur phone camera.</span></div>
-      <div class="f"><b>Reports</b><span>Stock, ledger, customer history — Print, PDF, Excel.</span></div>
-      <div class="f"><b>Hifazat</b><span>PIN / fingerprint, encrypted sync, phone approval.</span></div>
-      <div class="f"><b>Teams</b><span>Super Admin → Team Admin → staff. Har team sirf apna data dekhe.</span></div>
-      <div class="f"><b>Product approval</b><span>Naya product sirf Super Admin ki manzoori se list mein.</span></div>
-      <div class="f"><b>Kaam report</b><span>Tareekh ke hisaab se kis ne kitne connection / complaint kiye.</span></div>
-      <div class="f"><b>Auto update</b><span>Naya version app ke andar se — data wahin rehta hai.</span></div>
-    </div>
-  </section>
+<section class="alt" id="features"><div class="wrap">
+  <div class="eyebrow">Features</div>
+  <h2>Kya kya hai</h2>
+  <p class="sub">FTTH / cable operators ke rozana ke kaam ke liye banaya gaya.</p>
+  <div class="fgroups">
+    <div class="card"><h3>📦 Stock</h3><ul><li>SN / MAC tracking</li><li>Cable loops — meter khud</li><li>Opening stock, decimal (0.5)</li><li>Minimum stock alert</li></ul></div>
+    <div class="card"><h3>🛠 Field kaam</h3><ul><li>Connection form + GPS + power</li><li>Complaint: naya lagaya / purana nikala</li><li>Recovery · faulty devices</li><li>Form ki photos</li></ul></div>
+    <div class="card"><h3>🔎 Scan &amp; search</h3><ul><li>Photo se SN / MAC parhe</li><li>Camera / USB / Bluetooth scanner</li><li>ONT ya STB khud pehchane</li><li>SN, MAC, customer se search</li></ul></div>
+    <div class="card"><h3>📊 Report &amp; hifazat</h3><ul><li>Stock, ledger, customer history</li><li>Kaam report (date range)</li><li>Print, PDF, Excel</li><li>PIN, encrypted, weekly backup</li></ul></div>
+  </div>
+</div></section>
 
-  <section id="license">
-    <h2>Trial aur license</h2>
-    <p class="sub">Pehle 7 din poora version free. Phir:</p>
-    <div class="steps">
-      <div><b>Machine ID</b> — APK: Menu &gt; License · PC: About &gt; License. Copy karein.</div>
-      <div><b>WhatsApp</b> — Machine ID aur apna / company ka naam WSNex ko bhejein.</div>
-      <div><b>Key</b> — WSNex aap ko license key bhejega (sirf isi device ke liye).</div>
-      <div><b>Activate</b> — Key paste karke ACTIVATE. Data pehle jaisa mehfooz.</div>
-    </div>
-  </section>
+<section id="compare"><div class="wrap">
+  <div class="eyebrow">Muqabla</div>
+  <h2>Akela ya Office?</h2>
+  <p class="sub">Dono mein stock ka poora kaam ek jaisa hai — farq sirf team ka hai.</p>
+  <table class="compare">
+    <tr><th></th><th>Akela</th><th>Office</th></tr>
+    <tr><td>Stock, connection, complaint, recovery</td><td class="y">✓</td><td class="y">✓</td></tr>
+    <tr><td>Scan, search, reports, backup, update</td><td class="y">✓</td><td class="y">✓</td></tr>
+    <tr><td>Devices</td><td>1</td><td>Admin + 10</td></tr>
+    <tr><td>Staff ke phones / teams</td><td class="n">—</td><td class="y">✓</td></tr>
+    <tr><td>Product approval, kaam report (har banda)</td><td class="n">—</td><td class="y">✓</td></tr>
+    <tr><td>Qeemat (ek dafa)</td><td><b>Rs 3,000</b></td><td><b>Rs 12,000</b></td></tr>
+  </table>
+</div></section>
 
-  <section id="contact">
-    <div class="contact">
-      <div class="t"><h2>WSNex se rabta</h2><p class="sub" style="margin:0">License, online version, ya apne kaam ke mutabiq software — WhatsApp karein.</p></div>
-      <a class="btn primary" id="wa" href="https://wa.me/923396258977?text=Assalam%20o%20Alaikum%2C%20NexOps%20ke%20baare%20mein">WhatsApp 0339 6258977</a>
-      <a class="btn" href="mailto:rskacademy159@gmail.com?subject=NexOps">rskacademy159@gmail.com</a>
-    </div>
-  </section>
+<section class="alt" id="buy"><div class="wrap">
+  <div class="eyebrow">Khareedein</div>
+  <h2>Trial aur license</h2>
+  <p class="sub">Pehle 7 din poora version free. Pasand aaye to:</p>
+  <div class="steps">
+    <div><b>Machine ID</b> — APK: Menu &gt; License · PC: About &gt; License. Copy karein.</div>
+    <div><b>WhatsApp</b> — Machine ID, plan aur apna / company ka naam <a href="https://wa.me/923396258977">0339-6258977</a> par bhejein.</div>
+    <div><b>Payment</b> — Easypaisa / JazzCash / bank.</div>
+    <div><b>Activate</b> — license key paste karke ACTIVATE. Data pehle jaisa mehfooz.</div>
+  </div>
+  <p class="payline">1 saal ki updates free · key sirf usi device ke liye.</p>
+</div></section>
 
-  <footer><span>© <span id="yr"></span> NexOps · Developed by <b>WSNex</b></span><a href="https://wsnex.github.io/">wsnex.github.io</a></footer>
-</div>
+<section id="faq"><div class="wrap">
+  <div class="eyebrow">Sawal jawab</div>
+  <h2>Aam sawal</h2>
+  <div style="margin-top:12px">
+    <details><summary>Internet zaroori hai?</summary><p>Nahi. Akela mein bilkul nahi. Office mein staff ke phones admin PC / phone se usi WiFi ya hotspot par jurte hain.</p></details>
+    <details><summary>Update karne se data to nahi jayega?</summary><p>Nahi. App ke andar "Update" se naya version aata hai, data wahin rehta hai. Phir bhi hafte mein ek dafa khud backup banta hai.</p></details>
+    <details><summary>Purana Excel data daal sakte hain?</summary><p>Haan. Purana data import ho jata hai — naam ya ID na bhi ho to bhi — aur search mein milta hai.</p></details>
+    <details><summary>Baad mein Akela se Office par ja sakte hain?</summary><p>Haan. WhatsApp karein — data wahi rehta hai, sirf naya license key lagta hai.</p></details>
+  </div>
+</div></section>
+
+<section class="alt" id="contact"><div class="wrap contact">
+  <div class="t"><h2>WSNex se rabta</h2><p class="sub" style="margin:0">License, online version, ya apne kaam ke mutabiq software — WhatsApp karein.</p></div>
+  <a class="btn primary" id="wa" href="https://wa.me/923396258977?text=Assalam%20o%20Alaikum%2C%20NexOps%20ke%20baare%20mein">WhatsApp 0339 6258977</a>
+  <a class="btn" href="mailto:rskacademy159@gmail.com?subject=NexOps">rskacademy159@gmail.com</a>
+</div></section>
+
+<div class="wrap"><footer><span>© <span id="yr"></span> NexOps · Developed by <b>WSNex</b></span><a href="https://wsnex.github.io/">wsnex.github.io</a></footer></div>
 <script>
 (function () {
   // Downloads isi repo ki "latest" release se (GitHub khud APK + EXE banata hai)
