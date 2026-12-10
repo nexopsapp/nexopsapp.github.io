@@ -1,7 +1,7 @@
 {
- "version": "4.9",
- "build": 25,
- "notes": "Battery: staff phones ab CPU nahi jagate, kam talaash / polling. Internet rabta: nakami par ruk kar koshish (free had nahi tootegi), saaf wajah, 'Internet rabta test' button.",
+ "version": "5.0",
+ "build": 26,
+ "notes": "Battery: server phone CPU / WiFi zabardasti nahi jagata, internet par khula rabta (bar bar poochna band), 'Door ki team' ON/OFF switch. 3 koshish ke baad 'N entries server tak nahi gayi' + Abhi bhejein.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
