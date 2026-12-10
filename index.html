@@ -21,7 +21,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"NexOps","applicationCategory":"BusinessApplication",
  "operatingSystem":"Android, Windows","description":"FTTH / ISP stock management: ONT, STB, fiber cable loops, complaints, recovery, staff transfers. Works offline on office WiFi with admin PC or admin Android phone.",
- "url":"https://nexopsapp.github.io/","softwareVersion":"5.2",
+ "url":"https://nexopsapp.github.io/","softwareVersion":"5.3",
  "offers":[{"@type":"Offer","name":"Akela (single use)","price":"3000","priceCurrency":"PKR"},{"@type":"Offer","name":"Office network (admin + 10 users)","price":"12000","priceCurrency":"PKR"}],
  "author":{"@type":"Organization","name":"WSNex"}}
 </script>
@@ -112,13 +112,17 @@ footer b{color:var(--text)}
 .note{font-size:12.5px;color:var(--dim)}
 @media (max-width:900px){.hero,.plan{grid-template-columns:1fr}.phone{display:none}.who{grid-template-columns:1fr}.fgroups,.steps{grid-template-columns:1fr 1fr}nav .links{display:none}nav .mode{margin-left:auto}}
 @media (max-width:520px){.fgroups,.steps,ul.ok{grid-template-columns:1fr}.compare th,.compare td{padding:7px 8px}}
+.shots{display:flex;gap:12px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
+.shots figure{margin:0;flex:0 0 220px;scroll-snap-align:start}
+.shots img{width:220px;border-radius:18px;border:1px solid var(--line);display:block;background:#12151c}
+.shots figcaption{font-size:13px;color:var(--muted);margin-top:6px;text-align:center}
 </style>
 <script>try{var m=localStorage.getItem('nx_site_mode');if(m==='dark'||(!m&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>
 </head>
 <body>
 <header class="top"><div class="wrap"><nav>
   <a class="brand" href="#"><img src="nexops-icon.svg" alt="">NexOps</a>
-  <div class="links"><a href="#akela">Akela</a><a href="#office">Office</a><a href="#features">Features</a><a href="#buy">Khareedein</a><a href="#faq">Sawal</a><a href="#contact">Rabta</a></div>
+  <div class="links"><a href="#screens">Screens</a><a href="#akela">Akela</a><a href="#office">Office</a><a href="#features">Features</a><a href="#buy">Khareedein</a><a href="#faq">Sawal</a><a href="#contact">Rabta</a></div>
   <button class="mode" id="mode" type="button" aria-label="Light / Dark">🌙 Dark</button>
 </nav></div></header>
 
@@ -143,7 +147,19 @@ footer b{color:var(--text)}
   </div>
 </div></section>
 
-<section class="alt" id="who"><div class="wrap">
+<section class="alt" id="screens"><div class="wrap">
+  <div class="eyebrow">App ki jhalak</div>
+  <h2>Andar se aisi dikhti hai</h2>
+  <p class="sub">Android app ki asal screens — saaf, seedhi, Urdu / Roman mein.</p>
+  <div class="shots">
+    <figure><img src="img/screen1.jpg" alt="NexOps home: server online, mera stock" loading="lazy"><figcaption>Home: stock + server online</figcaption></figure>
+    <figure><img src="img/screen2.jpg" alt="NexOps Use form: customer ID se khud bhari maloomat aur cable handover" loading="lazy"><figcaption>Use form: ID se sab khud</figcaption></figure>
+    <figure><img src="img/screen3.jpg" alt="NexOps kaam report teams ke hisaab se" loading="lazy"><figcaption>Kaam report: team wise</figcaption></figure>
+    <figure><img src="img/screen4.jpg" alt="NexOps cloud backup recovery code aur stock report" loading="lazy"><figcaption>Cloud backup + stock report</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="who"><div class="wrap">
   <div class="eyebrow">Shuru kahan se karein</div>
   <h2>Aap ka kaam kaisa hai?</h2>
   <p class="sub">Teen raaste hain — apne hisaab se chunein. Neeche har ek ki poori tafseel hai.</p>
@@ -154,7 +170,7 @@ footer b{color:var(--text)}
   </div>
 </div></section>
 
-<section id="akela"><div class="wrap plan">
+<section class="alt" id="akela"><div class="wrap plan">
   <div>
     <div class="eyebrow">Plan 1</div>
     <h2>Akela (single use)</h2>
@@ -184,7 +200,7 @@ footer b{color:var(--text)}
   </div>
 </div></section>
 
-<section class="alt" id="office"><div class="wrap">
+<section id="office"><div class="wrap">
   <div class="plan">
     <div>
       <div class="eyebrow">Plan 2 · Dukaan / chhota ISP</div>
@@ -219,7 +235,7 @@ footer b{color:var(--text)}
   <div class="roles"><span>Super Admin (aap)</span><i>→</i><span>Team Admin</span><i>→</i><span>Staff</span><i style="margin-left:6px">· har level sirf apne neeche walon ka data dekhta hai</i></div>
 </div></section>
 
-<section id="online"><div class="wrap plan">
+<section class="alt" id="online"><div class="wrap plan">
   <div>
     <div class="eyebrow">Plan 3</div>
     <h2>Companies (online) <span class="chip soon" style="vertical-align:middle">Jald aa raha</span></h2>
@@ -233,7 +249,7 @@ footer b{color:var(--text)}
   </div>
 </div></section>
 
-<section class="alt" id="features"><div class="wrap">
+<section id="features"><div class="wrap">
   <div class="eyebrow">Features</div>
   <h2>Kya kya hai</h2>
   <p class="sub">FTTH / cable operators ke rozana ke kaam ke liye banaya gaya.</p>
@@ -245,7 +261,7 @@ footer b{color:var(--text)}
   </div>
 </div></section>
 
-<section id="compare"><div class="wrap">
+<section class="alt" id="compare"><div class="wrap">
   <div class="eyebrow">Muqabla</div>
   <h2>Akela ya Office?</h2>
   <p class="sub">Dono mein stock ka poora kaam ek jaisa hai — farq sirf team ka hai.</p>
@@ -260,7 +276,7 @@ footer b{color:var(--text)}
   </table>
 </div></section>
 
-<section class="alt" id="buy"><div class="wrap">
+<section id="buy"><div class="wrap">
   <div class="eyebrow">Khareedein</div>
   <h2>Trial aur license</h2>
   <p class="sub">Pehle 7 din poora version free. Pasand aaye to:</p>
@@ -273,7 +289,7 @@ footer b{color:var(--text)}
   <p class="payline">1 saal ki updates free · key sirf usi device ke liye.</p>
 </div></section>
 
-<section id="faq"><div class="wrap">
+<section class="alt" id="faq"><div class="wrap">
   <div class="eyebrow">Sawal jawab</div>
   <h2>Aam sawal</h2>
   <div style="margin-top:12px">
@@ -284,7 +300,7 @@ footer b{color:var(--text)}
   </div>
 </div></section>
 
-<section class="alt" id="contact"><div class="wrap contact">
+<section id="contact"><div class="wrap contact">
   <div class="t"><h2>WSNex se rabta</h2><p class="sub" style="margin:0">License, online version, ya apne kaam ke mutabiq software — WhatsApp karein.</p></div>
   <a class="btn primary" id="wa" href="https://wa.me/923396258977?text=Assalam%20o%20Alaikum%2C%20NexOps%20ke%20baare%20mein">WhatsApp 0339 6258977</a>
   <a class="btn" href="mailto:rskacademy159@gmail.com?subject=NexOps">rskacademy159@gmail.com</a>
