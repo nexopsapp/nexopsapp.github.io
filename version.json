@@ -1,7 +1,7 @@
 {
- "version": "4.7",
- "build": 23,
- "notes": "Kaam report team ke hisaab se: team chunein, kul New / Complaint / Relocation / Recovery, ginti par tap - poori tafseel (kis ne kaunsa connection), Excel. Har Team Admin sirf apni team ka.",
+ "version": "4.8",
+ "build": 24,
+ "notes": "Update ka masla theek: purani download dobara install nahi hoti, install se pehle version check hota hai. Team-wise kaam report, admin team ka kaam / customer history.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
