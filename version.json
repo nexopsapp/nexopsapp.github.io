@@ -1,7 +1,7 @@
 {
- "version": "5.1",
- "build": 27,
- "notes": "Firebase live sync (door ki team), Firebase par intezar, har phone ka apna database, server Online / Offline, Cloud backup + Recovery code, taala-band backup file (photos samet).",
+ "version": "5.2",
+ "build": 28,
+ "notes": "Purana data import: sheet ka har column khud milayein (admin ki product / customer maloomat / DC-FAT tafseel), khali khana khali.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
