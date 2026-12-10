@@ -1,7 +1,7 @@
 {
- "version": "4.5",
- "build": 21,
- "notes": "Server connection: app band / screen lock ho tab bhi company server se jura rehta hai (encrypted). Xiaomi / Oppo / Vivo par Autostart ka seedha button. Door ki team internet se, sync file WhatsApp se.",
+ "version": "4.6",
+ "build": 22,
+ "notes": "Connection: admin ka pata badle ya WiFi broadcast band ho to bhi staff khud poore WiFi par admin dhoond leta hai; 'Admin ko dobara dhoondein' button. Admin: Kaam report mein bande par tap - us ka sara kaam; customer ID ki poori history (kis ne kab kya kiya).",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
