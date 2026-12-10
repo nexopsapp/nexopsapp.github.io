@@ -1,7 +1,7 @@
 {
- "version": "5.5",
- "build": 31,
- "notes": "Purana data import ab Use form ki tarteeb se: pehle 'Kaam ki qism' column, phir form ke khane (Customer ID, naam, phone, area, DC, FAT...), phir products. Har khane ke saamne sheet ka column chunein.",
+ "version": "5.6",
+ "build": 32,
+ "notes": "Update ab atakta nahi: 30 second download na chale to naye link se zero se khud dobara, phir bhi na chale to app khud seedha download karti hai. Server phone ki battery: app band ho to internet par har 3 minute ek chhoti nazar (hamesha khula rabta nahi).",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
