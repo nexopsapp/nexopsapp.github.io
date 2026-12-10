@@ -1,7 +1,7 @@
 {
- "version": "4.8",
- "build": 24,
- "notes": "Update ka masla theek: purani download dobara install nahi hoti, install se pehle version check hota hai. Team-wise kaam report, admin team ka kaam / customer history.",
+ "version": "4.9",
+ "build": 25,
+ "notes": "Battery: staff phones ab CPU nahi jagate, kam talaash / polling. Internet rabta: nakami par ruk kar koshish (free had nahi tootegi), saaf wajah, 'Internet rabta test' button.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
