@@ -1,7 +1,7 @@
 {
- "version": "5.0",
- "build": 26,
- "notes": "Battery: server phone CPU / WiFi zabardasti nahi jagata, internet par khula rabta (bar bar poochna band), 'Door ki team' ON/OFF switch. 3 koshish ke baad 'N entries server tak nahi gayi' + Abhi bhejein.",
+ "version": "5.1",
+ "build": 27,
+ "notes": "Firebase live sync (door ki team), Firebase par intezar, har phone ka apna database, server Online / Offline, Cloud backup + Recovery code, taala-band backup file (photos samet).",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
