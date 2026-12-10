@@ -21,7 +21,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"NexOps","applicationCategory":"BusinessApplication",
  "operatingSystem":"Android, Windows","description":"FTTH / ISP stock management: ONT, STB, fiber cable loops, complaints, recovery, staff transfers. Works offline on office WiFi with admin PC or admin Android phone.",
- "url":"https://nexopsapp.github.io/","softwareVersion":"5.4",
+ "url":"https://nexopsapp.github.io/","softwareVersion": "5.5",
  "offers":[{"@type":"Offer","name":"Akela (single use)","price":"3000","priceCurrency":"PKR"},{"@type":"Offer","name":"Office network (admin + 10 users)","price":"12000","priceCurrency":"PKR"}],
  "author":{"@type":"Organization","name":"WSNex"}}
 </script>
@@ -116,6 +116,11 @@ footer b{color:var(--text)}
 .shots figure{margin:0;flex:0 0 220px;scroll-snap-align:start}
 .shots img{width:220px;border-radius:18px;border:1px solid var(--line);display:block;background:#12151c}
 .shots figcaption{font-size:13px;color:var(--muted);margin-top:6px;text-align:center}
+.pcshots{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:6px}
+.pcshots img{width:100%;border-radius:10px;border:1px solid var(--line);display:block}
+.pcshots figure{margin:0}.pcshots figcaption{font-size:13px;color:var(--muted);margin-top:5px;text-align:center}
+.shothead{font-weight:700;margin:14px 0 8px;display:flex;align-items:center;gap:8px}
+@media (max-width:700px){.pcshots{grid-template-columns:1fr}}
 </style>
 <script>try{var m=localStorage.getItem('nx_site_mode');if(m==='dark'||(!m&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>
 </head>
@@ -150,12 +155,20 @@ footer b{color:var(--text)}
 <section class="alt" id="screens"><div class="wrap">
   <div class="eyebrow">App ki jhalak</div>
   <h2>Andar se aisi dikhti hai</h2>
-  <p class="sub">Android app ki asal screens — saaf, seedhi, Urdu / Roman mein.</p>
+  <p class="sub">Android aur Windows (PC) — dono ki asal screens. Saaf, seedhi, Urdu / Roman mein.</p>
+  <div class="shothead">📱 Android app</div>
   <div class="shots">
     <figure><img src="img/screen1.jpg" alt="NexOps home: server online, mera stock" loading="lazy"><figcaption>Home: stock + server online</figcaption></figure>
     <figure><img src="img/screen2.jpg" alt="NexOps Use form: customer ID se khud bhari maloomat aur cable handover" loading="lazy"><figcaption>Use form: ID se sab khud</figcaption></figure>
     <figure><img src="img/screen3.jpg" alt="NexOps kaam report teams ke hisaab se" loading="lazy"><figcaption>Kaam report: team wise</figcaption></figure>
     <figure><img src="img/screen4.jpg" alt="NexOps cloud backup recovery code aur stock report" loading="lazy"><figcaption>Cloud backup + stock report</figcaption></figure>
+  </div>
+  <div class="shothead">💻 Windows (PC) — office server</div>
+  <div class="pcshots">
+    <figure><img src="img/pc1.jpg" alt="NexOps PC dashboard: stock summary" loading="lazy"><figcaption>Dashboard: product-wise stock</figcaption></figure>
+    <figure><img src="img/pc2.jpg" alt="NexOps PC Use form" loading="lazy"><figcaption>Use / Complaint form</figcaption></figure>
+    <figure><img src="img/pc3.jpg" alt="NexOps PC kaam report" loading="lazy"><figcaption>Kaam report: har banda, rozana graph</figcaption></figure>
+    <figure><img src="img/pc4.jpg" alt="NexOps PC stock report opening se balance" loading="lazy"><figcaption>Stock report: opening se balance tak</figcaption></figure>
   </div>
 </div></section>
 
