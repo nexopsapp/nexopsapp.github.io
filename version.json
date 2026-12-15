@@ -1,7 +1,7 @@
 {
- "version": "6.0",
- "build": 36,
- "notes": "Super Admin kisi bhi user ka saara data password ke saath mita sakta hai — us ka phone bhi agli sync par zero se shuru. Cloud backup upload ka % aur MB dikhta hai. (5.9: naya menu, duplicate hatana, Sab ka stock, Deployment kit.)",
+ "version": "6.1",
+ "build": 37,
+ "notes": "Purani entry mein saman add / hatana (stock khud dobara gina jata hai). App band / Recent se hatane par bhi sync service khud dobara chalu. Opening badalna ya manzoor karna Super Admin password se. Entries mein Customer ID: upar ID card, neeche tareekh-war history. Cable Handover mein client ka naam, ID, location. Complaint saman ke baghair bhi. '0 / use nahi hua' tick. Scan button tadad ke baghair bhi chalta hai.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
