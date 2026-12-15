@@ -1,7 +1,7 @@
 {
- "version": "6.2",
- "build": 38,
- "notes": "Cable Handover form saaf: optical power / package nahi (naam, ID, contact, address, GPS). Search mein address ke alfaaz alag alag (jaise 'dd block 38'). Naya: Qareeb ke customer (meri location se 100 m / 500 m / 1 km) aur har GPS par 'Map mein kholein'.",
+ "version": "6.3",
+ "build": 39,
+ "notes": "Edit ab Use form jaisa khulta hai (sab khane + saman bhare). PC: Cable Handover, saman ke baghair Complaint, '0 / use nahi hua', Deployment kit, address ke alfaaz se search, import mein tareekh / duplicate / ek khane mein do SN theek, Duplicate saaf karna, purane kaam mein saman add / hatana, user ka data password se mitana.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
