@@ -1,7 +1,7 @@
 {
- "version": "5.9",
- "build": 35,
- "notes": "Naya saaf menu (hisson mein, icons ke saath). Home par Duplicate hatane ka button. Report mein 'Saara purana data hatayein' (phir sheet dobara import). Server duplicate import khud chhor deta hai. Ek khane mein do SN / MAC alag alag. Super Admin: Sab ka stock (har bande ka). Use form mein Deployment kit set karne ka button.",
+ "version": "6.0",
+ "build": 36,
+ "notes": "Super Admin kisi bhi user ka saara data password ke saath mita sakta hai — us ka phone bhi agli sync par zero se shuru. Cloud backup upload ka % aur MB dikhta hai. (5.9: naya menu, duplicate hatana, Sab ka stock, Deployment kit.)",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
