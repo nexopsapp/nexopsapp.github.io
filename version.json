@@ -1,7 +1,7 @@
 {
- "version": "6.8",
- "build": 44,
- "notes": "Data mitayein ek jagah: kisi team (admin + members), kisi ek bande ya sab kuch ka data - password ke saath (Android menu > Account, PC menu > Data mitayein). Qareeb ke customer hata diya.",
+ "version": "6.9",
+ "build": 45,
+ "notes": "License: phone ka Machine ID ab pakka save rehta hai - update ke baad license dobara nahi maangegi (purani dono keys chalti hain).",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
