@@ -1,7 +1,7 @@
 {
- "version": "6.5",
- "build": 41,
- "notes": "PC final: Cable milan (handover aur connection ki cable khud jorna / admin faisla), Qareeb ke customer (map), Customer ID search par poora card + tareekh-war history, har list mein live search, Excel import mein column milan (kaun sa column kya hai), .0 wala masla khatam.",
+ "version": "6.6",
+ "build": 42,
+ "notes": "Entry par tap = poori tafseel + Edit. Team Admin ka naya member Super Admin ki manzoori ke baad chalega. Internet (mobile data) par bhi member add / phone approve / search. Har stock wali jagah Export: aaya / laga / baqi + SN / MAC kahan laga (purana data shamil ya nahi).",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
