@@ -1,7 +1,7 @@
 {
- "version": "6.7",
- "build": 43,
- "notes": "PC: Stock export (Excel) - har product kitna aaya / laga / baqi, har SN / MAC kahan laga, purana (import) data shamil ya nahi, product chunein. Dashboard, Report aur menu mein. Naya team member Super Admin ki manzoori se.",
+ "version": "6.8",
+ "build": 44,
+ "notes": "Data mitayein ek jagah: kisi team (admin + members), kisi ek bande ya sab kuch ka data - password ke saath (Android menu > Account, PC menu > Data mitayein). Qareeb ke customer hata diya.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
