@@ -1,7 +1,7 @@
 {
- "version": "6.6",
- "build": 42,
- "notes": "Entry par tap = poori tafseel + Edit. Team Admin ka naya member Super Admin ki manzoori ke baad chalega. Internet (mobile data) par bhi member add / phone approve / search. Har stock wali jagah Export: aaya / laga / baqi + SN / MAC kahan laga (purana data shamil ya nahi).",
+ "version": "6.7",
+ "build": 43,
+ "notes": "PC: Stock export (Excel) - har product kitna aaya / laga / baqi, har SN / MAC kahan laga, purana (import) data shamil ya nahi, product chunein. Dashboard, Report aur menu mein. Naya team member Super Admin ki manzoori se.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
