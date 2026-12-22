@@ -1,7 +1,7 @@
 {
- "version": "6.9",
- "build": 45,
- "notes": "License: phone ka Machine ID ab pakka save rehta hai - update ke baad license dobara nahi maangegi (purani dono keys chalti hain).",
+ "version": "7.0",
+ "build": 46,
+ "notes": "Team Admin: menu mein 'Meri team + naya member' (bara button), 'Purana data import (Excel)' aur 'Report / Export (Excel)'.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
