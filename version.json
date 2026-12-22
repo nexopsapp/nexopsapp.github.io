@@ -1,7 +1,7 @@
 {
- "version": "7.1",
- "build": 47,
- "notes": "Team ka saanjha stock: team ke sab members ek hi dher se use karte hain (entry par karne wale ka naam). Meri team mein Team ka stock. QR buttons ke saaf naam.",
+ "version": "7.2",
+ "build": 48,
+ "notes": "User hatayein: Android (Team > user > User hatayein) aur PC (Data mitayein > User bhi hatayein) - password ke saath. Team ka saanjha stock.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
