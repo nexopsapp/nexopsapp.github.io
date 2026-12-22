@@ -1,7 +1,7 @@
 {
- "version": "7.0",
- "build": 46,
- "notes": "Team Admin: menu mein 'Meri team + naya member' (bara button), 'Purana data import (Excel)' aur 'Report / Export (Excel)'.",
+ "version": "7.1",
+ "build": 47,
+ "notes": "Team ka saanjha stock: team ke sab members ek hi dher se use karte hain (entry par karne wale ka naam). Meri team mein Team ka stock. QR buttons ke saaf naam.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
