@@ -1,7 +1,7 @@
 {
- "version": "7.9",
- "build": 55,
- "notes": "Sab ka stock: bara Export button (company / team / banda) + har team aur bande ka alag export, tareekh se-tak, Excel ya PDF. User page par bhi usi bande ka export.",
+ "version": "8.0",
+ "build": 56,
+ "notes": "PC: team ka saanjha stock, Office staff (Super Admin ka stock), Block (sirf dekhe), Sirf Recovery staff, team ka export. Android: sab pichle features.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
