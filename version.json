@@ -1,7 +1,7 @@
 {
- "version": "7.3",
- "build": 49,
- "notes": "Office staff: Super Admin ka apna staff - Super Admin ka hi stock sambhale (Stock In, kis ko kitna maal diya). Team ka saanjha stock. User hatayein.",
+ "version": "7.4",
+ "build": 50,
+ "notes": "Door ki team: 'Hamesha live' ON = Super Admin phone background mein bhi jawab deta hai. Export: Excel ya PDF, tareekh se-tak, har customer ek line (border wali table). Purane import mein STB ka MAC.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
