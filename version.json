@@ -1,7 +1,7 @@
 {
- "version": "7.6",
- "build": 52,
- "notes": "Naya phone par data wapis: staff/admin (Server connection > Saara purana data wapis), Super Admin (Report/Backup > Team ke phones se data wapis). Sirf Recovery staff. License page par hara ACTIVE. APK mehfooz (obfuscate).",
+ "version": "7.7",
+ "build": 53,
+ "notes": "User block (sirf purana data dekhe, naya kaam band). Rozana stock: Home par Opening / Aaya / Laga / Closing (aaj, kal, koi bhi din); PC dashboard par Aaj / Kal / Is mahine.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
