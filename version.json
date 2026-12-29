@@ -1,7 +1,7 @@
 {
- "version": "8.2",
- "build": 58,
- "notes": "Data ab foran jata hai: app band / screen off ho tab bhi upload (entry ke baad 1 minute ka intezar khatam). Super Admin ka \"Hamesha live\" khud ON. Har Team Admin ke phone mein poori company ki hifazati copy (nazar nahi aati, sirf data wapis laane ke liye). Battery ijazat ka haal Server connection mein.",
+ "version": "8.3",
+ "build": 59,
+ "notes": "Export ab pehle PDF screen par khulta hai: dekhein, phir PDF/Excel Save ya Bhejein (save na karein to phone ki jagah nahi lagti). Har report mein products ka total. Bari reports (hazaron kaam) ab banti hain: PDF 10,000 lines, Excel mein sab.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
