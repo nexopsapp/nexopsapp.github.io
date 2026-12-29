@@ -1,7 +1,7 @@
 {
- "version": "8.7",
- "build": 63,
- "notes": "Internet ka backup rasta: Firebase band ho to data Cloudflare se jata hai (phir ntfy). Naya darja: Deputy Super Admin - poori company dekhe, Super Admin ka stock sambhale, members banaye, manzooriyan aur block kare.",
+ "version": "8.8",
+ "build": 64,
+ "notes": "Naya kaam: Field Work (Area list se, DC number, FAT ginti aur har FAT ki tafseel, saman Deployment kit se). Super Admin / Deputy har team ka kaam chunte hain - team ko sirf wahi button dikhte hain. Bacha saman company stock mein wapis: Deputy bhi accept kar sakta hai.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
