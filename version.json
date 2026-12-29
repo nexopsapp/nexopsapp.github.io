@@ -1,7 +1,7 @@
 {
- "version": "8.4",
- "build": 60,
- "notes": "Android data ab SQLite database mein: har nayi entry foran aur halki save hoti hai (pehle poori file dobara likhi jati thi). Hazaron kaam mahina par bhi phone sust nahi hoga. Purana data pehli dafa kholne par khud muntaqil hota hai.",
+ "version": "8.5",
+ "build": 61,
+ "notes": "Khata band: purane mahine database mein mehfooz, app mein sirf un ka khulasa (stock, SN, drum) - app halki aur tez. Purani tareekh ki report, search, customer history aur export database se. Export ke dauran processing aur tayyar hone par notification.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
