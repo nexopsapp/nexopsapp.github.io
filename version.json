@@ -1,7 +1,7 @@
 {
- "version": "8.5",
- "build": 61,
- "notes": "Khata band: purane mahine database mein mehfooz, app mein sirf un ka khulasa (stock, SN, drum) - app halki aur tez. Purani tareekh ki report, search, customer history aur export database se. Export ke dauran processing aur tayyar hone par notification.",
+ "version": "8.6",
+ "build": 62,
+ "notes": "Search mein PDF: har kaam ki alag PDF, sab nateejon ki PDF, aur Customer ID ki poori history ki PDF (band khate samet). Purani entry ki tafseel edit. ONT wale kaam ka edit theek; mitayi entries Team Admin ke phone se bhi mitti hain.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
