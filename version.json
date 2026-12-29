@@ -1,7 +1,7 @@
 {
- "version": "8.6",
- "build": 62,
- "notes": "Search mein PDF: har kaam ki alag PDF, sab nateejon ki PDF, aur Customer ID ki poori history ki PDF (band khate samet). Purani entry ki tafseel edit. ONT wale kaam ka edit theek; mitayi entries Team Admin ke phone se bhi mitti hain.",
+ "version": "8.7",
+ "build": 63,
+ "notes": "Internet ka backup rasta: Firebase band ho to data Cloudflare se jata hai (phir ntfy). Naya darja: Deputy Super Admin - poori company dekhe, Super Admin ka stock sambhale, members banaye, manzooriyan aur block kare.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
