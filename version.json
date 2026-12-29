@@ -1,7 +1,7 @@
 {
- "version": "8.1",
- "build": 57,
- "notes": "Kaam report: Export (Excel / PDF) - har bande ka khulasa + har kaam ek line (tareekh se-tak, team ke hisaab se). Bande ke kaam ke page par bhi export.",
+ "version": "8.2",
+ "build": 58,
+ "notes": "Data ab foran jata hai: app band / screen off ho tab bhi upload (entry ke baad 1 minute ka intezar khatam). Super Admin ka \"Hamesha live\" khud ON. Har Team Admin ke phone mein poori company ki hifazati copy (nazar nahi aati, sirf data wapis laane ke liye). Battery ijazat ka haal Server connection mein.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
