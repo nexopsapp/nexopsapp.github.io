@@ -1,7 +1,7 @@
 {
- "version": "8.8",
- "build": 64,
- "notes": "Naya kaam: Field Work (Area list se, DC number, FAT ginti aur har FAT ki tafseel, saman Deployment kit se). Super Admin / Deputy har team ka kaam chunte hain - team ko sirf wahi button dikhte hain. Bacha saman company stock mein wapis: Deputy bhi accept kar sakta hai.",
+ "version": "8.9",
+ "build": 65,
+ "notes": "Field Work form aasaan: kya kaam kiya (khud likhein), Area list se, DC number, tafseel (FAT no waghera). GPS hata diya. Saman Deployment kit se.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
