@@ -1,7 +1,7 @@
 {
- "version": "9.0",
- "build": 66,
- "notes": "PC version update: Field Work (kaam, Area, DC, tafseel) aur team ka kaam (Teams / Stores mein tick) ab PC par bhi. Phone wale PC server se jure hon to unhein bhi team ke kaam hi dikhte hain.",
+ "version": "9.1",
+ "build": 67,
+ "notes": "PC: menu mein \"Purana data (Excel import)\" - file upload ya Excel se copy-paste. Stock export aur Export PDF ek hi \"Export (Excel / PDF)\" page par. About aur Update ek menu.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
