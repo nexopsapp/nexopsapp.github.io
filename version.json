@@ -1,7 +1,7 @@
 {
- "version": "9.3",
- "build": 69,
- "notes": "SN / MAC theek karein (Menu, ya opening list mein SN par tap): har jagah badalta hai, Team Admin ki darkhwast Super Admin ko. Ghalti theek: 1000+ tadad (3,000) wale products opening / edit / kit mein 0 gine ja rahe the.",
+ "version": "9.4",
+ "build": 70,
+ "notes": "SN / MAC theek karein: Dhoondein ab foran (Team Admin ke phone ke data se) - pehle server ke intezar mein atak jata tha. Koi ghalti ho to screen par likha aata hai.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
