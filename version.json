@@ -1,7 +1,7 @@
 {
- "version": "9.1",
- "build": 67,
- "notes": "PC: menu mein \"Purana data (Excel import)\" - file upload ya Excel se copy-paste. Stock export aur Export PDF ek hi \"Export (Excel / PDF)\" page par. About aur Update ek menu.",
+ "version": "9.2",
+ "build": 68,
+ "notes": "Team Admin ka entry edit / delete aur opening badalna ab Super Admin ko darkhwast (purana -> naya dikhta hai) - manzoor / wapis. Stock In delete. Purani entry mein baad mein Stock In hua ONT ab lag jata hai (usi din wala bhi).",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
