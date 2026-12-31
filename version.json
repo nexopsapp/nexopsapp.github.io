@@ -1,7 +1,7 @@
 {
- "version": "9.2",
- "build": 68,
- "notes": "Team Admin ka entry edit / delete aur opening badalna ab Super Admin ko darkhwast (purana -> naya dikhta hai) - manzoor / wapis. Stock In delete. Purani entry mein baad mein Stock In hua ONT ab lag jata hai (usi din wala bhi).",
+ "version": "9.3",
+ "build": 69,
+ "notes": "SN / MAC theek karein (Menu, ya opening list mein SN par tap): har jagah badalta hai, Team Admin ki darkhwast Super Admin ko. Ghalti theek: 1000+ tadad (3,000) wale products opening / edit / kit mein 0 gine ja rahe the.",
  "apk": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk",
  "exe": "https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"
 }
