@@ -1,351 +1,75 @@
 <!doctype html>
-<html lang="en">
+<html lang="ur-Latn">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NexOps · FTTH Stock Management by WSNex</title>
-<meta name="description" content="NexOps — FTTH / ISP stock management: ONT, STB, cable loops, complaints, recovery, transfers. Android + Windows. Akela, dukaan / chhota ISP, aur bari companies ke liye. Developed by WSNex.">
-<meta name="theme-color" content="#F6F5F1" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#15171A" media="(prefers-color-scheme: dark)">
-<meta name="keywords" content="FTTH stock management, ISP inventory software, ONT stock, fiber cable loop tracking, ISP software Pakistan, stock management app Android, NexOps, WSNex">
+<title>NexOps: FTTH Stock Management Software for ISPs, Pakistan</title>
+<meta name="description" content="ONT, STB aur fiber cable ka poora hisaab: stock, connection, complaint, recovery aur staff transfers. Android aur Windows, internet ke baghair. 7 din free.">
+<meta name="theme-color" content="#f6c52e" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1e25" media="(prefers-color-scheme: dark)">
 <meta name="author" content="WSNex">
-<meta name="robots" content="index,follow">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://nexopsapp.github.io/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="NexOps">
-<meta property="og:title" content="NexOps · FTTH / ISP Stock Management (Android + Windows)">
-<meta property="og:description" content="ONT, STB, cable loops, complaints, recovery aur staff transfers — offline WiFi par. Admin PC ya Android phone. 7 din free trial.">
-<meta property="og:url" content="https://nexopsapp.github.io/">
-<meta property="og:image" content="https://nexopsapp.github.io/icon-192.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:type" content="website"><meta property="og:site_name" content="NexOps">
+<meta property="og:title" content="NexOps: FTTH Stock Management Software for ISPs, Pakistan"><meta property="og:description" content="ONT, STB aur fiber cable ka poora hisaab: stock, connection, complaint, recovery aur staff transfers. Android aur Windows, internet ke baghair. 7 din free.">
+<meta property="og:url" content="https://nexopsapp.github.io/"><meta property="og:image" content="https://nexopsapp.github.io/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"NexOps","applicationCategory":"BusinessApplication",
  "operatingSystem":"Android, Windows","description":"FTTH / ISP stock management: ONT, STB, fiber cable loops, complaints, recovery, staff transfers. Works offline on office WiFi with admin PC or admin Android phone.",
- "url":"https://nexopsapp.github.io/","softwareVersion": "9.5",
+ "url":"https://nexopsapp.github.io/","image":"https://nexopsapp.github.io/img/og.png","softwareVersion": "9.5",
  "offers":[{"@type":"Offer","name":"Akela (single use)","price":"3000","priceCurrency":"PKR"},{"@type":"Offer","name":"Office network (admin + 10 users)","price":"12000","priceCurrency":"PKR"}],
- "author":{"@type":"Organization","name":"WSNex"}}
+ "author":{"@type":"Organization","name":"WSNex","url":"https://wsnex.github.io/"}}
 </script>
-<link rel="icon" href="nexops-icon.svg">
-<link rel="apple-touch-icon" href="icon-192.png">
-<style>
-:root{--bg:#F6F5F1;--alt:#EEECE6;--card:#FFFFFF;--card2:#F1EFE9;--line:#E2DED5;--text:#1F2328;--muted:#5B6168;--dim:#858B92;
-  --acc:#0F766E;--acc2:#115E59;--accbg:#E3F1EF;--shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.04)}
-html.dark{--bg:#15171A;--alt:#1A1C20;--card:#212428;--card2:#282C31;--line:#32373D;--text:#E8E6E1;--muted:#A3A8AE;--dim:#7D838A;
-  --acc:#2DB3A4;--acc2:#5CCFC2;--accbg:#1E3532;--shadow:none}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:60px}
-body{background:var(--bg);color:var(--text);font:16px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
-a{color:var(--acc);text-decoration:none} a:hover{text-decoration:underline}
-.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
-header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav{display:flex;align-items:center;gap:12px;height:56px}
-nav .brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:19px;color:var(--text)}
-nav .brand:hover{text-decoration:none} nav .brand img{width:28px;height:28px}
-nav .links{margin-left:auto;display:flex;gap:18px;font-size:15px}
-nav .links a{color:var(--muted)} nav .links a:hover{color:var(--text);text-decoration:none}
-.mode{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:8px;padding:5px 10px;font:inherit;font-size:14px;cursor:pointer}
-section{padding:30px 0;border-bottom:1px solid var(--line)}
-section.alt{background:var(--alt)}
-.eyebrow{font-size:13px;color:var(--acc);font-weight:600;text-transform:uppercase;letter-spacing:.6px}
-h1{font-size:clamp(28px,4.6vw,42px);line-height:1.15;font-weight:700;margin:4px 0 8px;letter-spacing:-.5px}
-h2{font-size:25px;font-weight:700;letter-spacing:-.3px;margin:2px 0 2px}
-h3{font-size:17px;font-weight:700}
-.sub{color:var(--muted);margin-bottom:14px;max-width:680px}
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center}
-.lead{color:var(--muted);font-size:17px;max-width:560px}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-.facts{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:14px;color:var(--muted)}
-.facts span::before{content:"✓ ";color:var(--acc);font-weight:700}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 16px;border-radius:9px;font-weight:600;font-size:15px;border:1px solid var(--line);color:var(--text);background:var(--card)}
-.btn:hover{text-decoration:none;border-color:var(--dim)}
-.btn.primary{background:var(--acc);border-color:var(--acc);color:#fff}
-html.dark .btn.primary{color:#0E1514}
-.btn.primary:hover{background:var(--acc2);border-color:var(--acc2)}
-.phone{justify-self:center;width:250px;border-radius:22px;border:1px solid var(--line);background:var(--card);padding:14px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:6px}
-.phone .hd{font-weight:700;font-size:14px;display:flex;justify-content:space-between;margin-bottom:2px}
-.phone .hd small{color:var(--dim);font-weight:400}
-.phone .row{background:var(--card2);border-radius:8px;padding:7px 10px;font-size:13px;display:flex;justify-content:space-between}
-.phone .row b{color:var(--acc)} .phone .sep{font-size:11px;color:var(--dim);margin-top:4px}
-.who{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
-.card p{color:var(--muted);font-size:14px;margin-top:3px}
-.card .ic{font-size:22px;line-height:1;margin-bottom:6px}
-.card .go{display:inline-block;margin-top:8px;font-size:14px;font-weight:600}
-.plan{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:start}
-.price{font-size:30px;font-weight:700;margin:6px 0 2px} .price small{font-size:14px;font-weight:400;color:var(--muted)}
-.chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--accbg);color:var(--acc)}
-.chip.soon{background:var(--card2);color:var(--muted)}
-ul.ok{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:5px 18px;font-size:14.5px}
-ul.ok.one{grid-template-columns:1fr}
-ul.ok li{padding-left:20px;position:relative}
-ul.ok li::before{content:"✓";position:absolute;left:0;color:var(--acc);font-weight:700}
-.side{display:flex;flex-direction:column;gap:8px}
-.side .note{margin-top:2px}
-.setup{counter-reset:s;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--muted)}
-.setup li{display:flex;gap:9px;align-items:flex-start}
-.setup li::before{counter-increment:s;content:counter(s);flex:0 0 22px;height:22px;border-radius:50%;background:var(--accbg);color:var(--acc);font-weight:700;font-size:12px;display:grid;place-items:center;margin-top:1px}
-.setup b{color:var(--text)}
-.roles{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0 2px;font-size:14px}
-.roles span{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-weight:600}
-.roles i{color:var(--dim);font-style:normal}
-.fgroups{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.fgroups h3{font-size:15px;margin-bottom:6px;padding-bottom:6px;border-bottom:1px solid var(--line)}
-.fgroups ul{list-style:none;font-size:14px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
-.compare{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14.5px}
-.compare th,.compare td{padding:8px 12px;border-bottom:1px solid var(--line);text-align:left}
-.compare th{background:var(--card2);font-weight:600}
-.compare td:not(:first-child),.compare th:not(:first-child){text-align:center;width:22%}
-.compare .y{color:var(--acc);font-weight:700} .compare .n{color:var(--dim)}
-.compare tr:last-child td{border-bottom:0}
-.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.steps div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--muted)}
-.steps div::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--accbg);color:var(--acc);font-weight:700;font-size:14px;margin-bottom:5px}
-.steps b{color:var(--text)}
-.payline{margin-top:10px;font-size:14px;color:var(--muted)}
-details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
-details summary{cursor:pointer;font-weight:600}
-details p{color:var(--muted);font-size:14.5px;margin-top:6px}
-.contact{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.contact .t{flex:1 1 280px}
-footer{color:var(--dim);font-size:13px;padding:16px 0 24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-footer b{color:var(--text)}
-.note{font-size:12.5px;color:var(--dim)}
-@media (max-width:900px){.hero,.plan{grid-template-columns:1fr}.phone{display:none}.who{grid-template-columns:1fr}.fgroups,.steps{grid-template-columns:1fr 1fr}nav .links{display:none}nav .mode{margin-left:auto}}
-@media (max-width:520px){.fgroups,.steps,ul.ok{grid-template-columns:1fr}.compare th,.compare td{padding:7px 8px}}
-.shots{display:flex;gap:12px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
-.shots figure{margin:0;flex:0 0 220px;scroll-snap-align:start}
-.shots img{width:220px;border-radius:18px;border:1px solid var(--line);display:block;background:#12151c}
-.shots figcaption{font-size:13px;color:var(--muted);margin-top:6px;text-align:center}
-.pcshots{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:6px}
-.pcshots img{width:100%;border-radius:10px;border:1px solid var(--line);display:block}
-.pcshots figure{margin:0}.pcshots figcaption{font-size:13px;color:var(--muted);margin-top:5px;text-align:center}
-.shothead{font-weight:700;margin:14px 0 8px;display:flex;align-items:center;gap:8px}
-@media (max-width:700px){.pcshots{grid-template-columns:1fr}}
-</style>
+<link rel="icon" href="nexops-icon.svg"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preload" href="assets/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css?v=2">
 <script>try{var m=localStorage.getItem('nx_site_mode');if(m==='dark'||(!m&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>
 </head>
-<body>
-<header class="top"><div class="wrap"><nav>
-  <a class="brand" href="#"><img src="nexops-icon.svg" alt="">NexOps</a>
-  <div class="links"><a href="#screens">Screens</a><a href="#akela">Akela</a><a href="#office">Office</a><a href="#features">Features</a><a href="#buy">Khareedein</a><a href="#faq">Sawal</a><a href="#contact">Rabta</a></div>
-  <button class="mode" id="mode" type="button" aria-label="Light / Dark">🌙 Dark</button>
-</nav></div></header>
-
-<section><div class="wrap hero">
-  <div>
-    <div class="eyebrow">FTTH / ISP stock ka hisaab</div>
-    <h1>Har ONT, har meter cable — ek jagah, saaf hisaab.</h1>
-    <p class="lead">ONT, STB, router, drop cable loops, patch cords — har piece ka hisaab. Stock In, connection, complaint, recovery, transfer aur reports. Android + Windows, internet ke baghair bhi.</p>
-    <div class="cta"><a class="btn primary" href="#who">Download — 7 din free</a><a class="btn" id="waTop" href="#contact">WhatsApp par poochein</a></div>
-    <div class="facts"><span>Offline — WiFi / hotspot</span><span>Android + Windows</span><span>Ek dafa ki qeemat</span><span>Urdu / Roman aasan</span></div>
-  </div>
-  <div class="phone" aria-hidden="true">
-    <div class="hd">Stock <small>aaj</small></div>
-    <div class="row">Huawei ONT <b>42 pcs</b></div>
-    <div class="row">Drop cable 1F <b>1,850 m</b></div>
-    <div class="row">Patch cord <b>120 pcs</b></div>
-    <div class="row">STB <b>18 pcs</b></div>
-    <div class="sep">Aaj ka kaam</div>
-    <div class="row">Connection · Citi Housing <b>Ali</b></div>
-    <div class="row">Complaint · CID 4521 <b>✓</b></div>
-    <div class="row">Recovery · 2 device <b>✓</b></div>
-  </div>
-</div></section>
-
-<section class="alt" id="screens"><div class="wrap">
-  <div class="eyebrow">App ki jhalak</div>
-  <h2>Andar se aisi dikhti hai</h2>
-  <p class="sub">Android aur Windows (PC) — dono ki asal screens. Saaf, seedhi, Urdu / Roman mein.</p>
-  <div class="shothead">📱 Android app</div>
-  <div class="shots">
-    <figure><img src="img/screen1.jpg" alt="NexOps home: server online, mera stock" loading="lazy"><figcaption>Home: stock + server online</figcaption></figure>
-    <figure><img src="img/screen2.jpg" alt="NexOps Use form: customer ID se khud bhari maloomat aur cable handover" loading="lazy"><figcaption>Use form: ID se sab khud</figcaption></figure>
-    <figure><img src="img/screen3.jpg" alt="NexOps kaam report teams ke hisaab se" loading="lazy"><figcaption>Kaam report: team wise</figcaption></figure>
-    <figure><img src="img/screen4.jpg" alt="NexOps cloud backup recovery code aur stock report" loading="lazy"><figcaption>Cloud backup + stock report</figcaption></figure>
-  </div>
-  <div class="shothead">💻 Windows (PC) — office server</div>
-  <div class="pcshots">
-    <figure><img src="img/pc1.jpg" alt="NexOps PC dashboard: stock summary" loading="lazy"><figcaption>Dashboard: product-wise stock</figcaption></figure>
-    <figure><img src="img/pc2.jpg" alt="NexOps PC Use form" loading="lazy"><figcaption>Use / Complaint form</figcaption></figure>
-    <figure><img src="img/pc3.jpg" alt="NexOps PC kaam report" loading="lazy"><figcaption>Kaam report: har banda, rozana graph</figcaption></figure>
-    <figure><img src="img/pc4.jpg" alt="NexOps PC stock report opening se balance" loading="lazy"><figcaption>Stock report: opening se balance tak</figcaption></figure>
-  </div>
-</div></section>
-
-<section id="who"><div class="wrap">
-  <div class="eyebrow">Shuru kahan se karein</div>
-  <h2>Aap ka kaam kaisa hai?</h2>
-  <p class="sub">Teen raaste hain — apne hisaab se chunein. Neeche har ek ki poori tafseel hai.</p>
-  <div class="who">
-    <div class="card"><div class="ic">👤</div><h3>Akela kaam karta hoon</h3><p>Ek banda, ek phone ya ek PC. Apna stock aur apne connections.</p><a class="go" href="#akela">Akela plan dekhein →</a></div>
-    <div class="card"><div class="ic">🏢</div><h3>Office / chhota ISP</h3><p>Admin + 4–10 log. Staff ke phones office WiFi par admin se jurte hain.</p><a class="go" href="#office">Office plan dekhein →</a></div>
-    <div class="card"><div class="ic">🌐</div><h3>Kai branches (online)</h3><p>Field staff kahin se bhi internet par. Monthly plan.</p><a class="go" href="#online">Online — jald →</a></div>
-  </div>
-</div></section>
-
-<section class="alt" id="akela"><div class="wrap plan">
-  <div>
-    <div class="eyebrow">Plan 1</div>
-    <h2>Akela (single use)</h2>
-    <p class="sub">Apna store / kaam khud sambhalte hain — ek hi jagah, ek hi device. Sab kuch aap ke haath mein, kisi approval ki zaroorat nahi.</p>
-    <ul class="ok">
-      <li>Sirf phone ya sirf PC — server nahi</li>
-      <li>Apne products khud banayein / badlein / hatayein</li>
-      <li>Connection form: naam, ID, package, area, DC / FAT, GPS, power</li>
-      <li>SN / MAC scan — ONT ya STB khud pehchane</li>
-      <li>Search: SN, MAC ya customer se poori history</li>
-      <li>Purana data import, opening stock tareekh ke saath</li>
-      <li>Hafte mein ek dafa khud backup</li>
-      <li>Excel / PDF reports</li>
-      <li>Light / Dark aur rang apni pasand ke</li>
-      <li>App ke andar se update — data wahin</li>
-    </ul>
-  </div>
-  <div class="card side">
-    <div class="price">Rs 3,000 <small>ek dafa · lifetime</small></div>
-    <a class="btn primary dl-apk" href="#">Android APK</a>
-    <a class="btn dl-win" href="#">Windows (PC)</a>
-    <ol class="setup" style="margin-top:6px">
-      <li><span><b>Install</b> karein (7 din free)</span></li>
-      <li><span>APK: pehli dafa <b>"Akela"</b> chunein · PC setup: <b>"Sirf main"</b></span></li>
-      <li><span>Products aur opening stock daalein — kaam shuru</span></li>
-    </ol>
-  </div>
-</div></section>
-
-<section id="office"><div class="wrap">
-  <div class="plan">
-    <div>
-      <div class="eyebrow">Plan 2 · Dukaan / chhota ISP</div>
-      <h2>Office network (4–10 log)</h2>
-      <p class="sub">Admin <b>PC ya Android phone</b> — staff ke phones usi WiFi / hotspot par jurte hain. Internet zaroori nahi. Akela wala sab kuch, aur team ka poora nizaam:</p>
-      <ul class="ok">
-        <li>Admin PC (EXE) ya admin phone (APK)</li>
-        <li>Har team sirf apna data dekhe</li>
-        <li>Staff → Team Admin → Super Admin data (WiFi / P2P)</li>
-        <li>Naya product sirf Super Admin ki approval se</li>
-        <li>Kaam report: kis ne kitne connection / complaint</li>
-        <li>Issue / transfer + accept</li>
-        <li>Phone QR se register, admin approve kare</li>
-        <li>Staff ka data uske phone mein bhi, admin ke paas bhi</li>
-        <li>PIN / fingerprint lock, encrypted sync</li>
-        <li>Super Admin apna role kisi ko de sakta hai</li>
-      </ul>
-    </div>
-    <div class="card side">
-      <span class="chip" style="align-self:flex-start">Sab se zyada istemal</span>
-      <div class="price">Rs 12,000 <small>ek dafa · admin + 10 users</small></div>
-      <span class="note" style="margin-top:-4px">Zyada users: Rs 500 fi user</span>
-      <a class="btn primary dl-win" href="#">Office PC (server)</a>
-      <a class="btn dl-apk" href="#">Admin phone / staff APK</a>
-      <ol class="setup" style="margin-top:6px">
-        <li><span>Admin PC: setup <b>"Team"</b> · ya admin phone: APK &gt; <b>"Team admin"</b></span></li>
-        <li><span>Users banayein — <b>Admin</b> ya <b>Staff</b>, "team bana sakta hai" tick</span></li>
-        <li><span>Staff: APK &gt; <b>"Company / team"</b> → admin ka QR scan</span></li>
-      </ol>
-    </div>
-  </div>
-  <div class="roles"><span>Super Admin (aap)</span><i>→</i><span>Team Admin</span><i>→</i><span>Staff</span><i style="margin-left:6px">· har level sirf apne neeche walon ka data dekhta hai</i></div>
-</div></section>
-
-<section class="alt" id="online"><div class="wrap plan">
-  <div>
-    <div class="eyebrow">Plan 3</div>
-    <h2>Companies (online) <span class="chip soon" style="vertical-align:middle">Jald aa raha</span></h2>
-    <p class="sub">Kai branches, field staff kahin se bhi — internet par. Hum aap ka account bana kar dete hain.</p>
-    <ul class="ok one"><li>Owner, Admin / Supervisor, staff</li><li>Har jagah se login (web + APK)</li><li>Monthly plan, har branch</li></ul>
-  </div>
-  <div class="card side">
-    <div class="price">Monthly <small>har branch</small></div>
-    <a class="btn primary wa-company" href="#contact">WhatsApp par rabta</a>
-    <span class="note">Abhi offline (WiFi) version istemal karein.</span>
-  </div>
-</div></section>
-
-<section id="features"><div class="wrap">
-  <div class="eyebrow">Features</div>
-  <h2>Kya kya hai</h2>
-  <p class="sub">FTTH / cable operators ke rozana ke kaam ke liye banaya gaya.</p>
-  <div class="fgroups">
-    <div class="card"><h3>📦 Stock</h3><ul><li>SN / MAC tracking</li><li>Cable loops — meter khud</li><li>Opening stock, decimal (0.5)</li><li>Minimum stock alert</li></ul></div>
-    <div class="card"><h3>🛠 Field kaam</h3><ul><li>Connection form + GPS + power</li><li>Complaint: naya lagaya / purana nikala</li><li>Recovery · faulty devices</li><li>Form ki photos</li></ul></div>
-    <div class="card"><h3>🔎 Scan &amp; search</h3><ul><li>Photo se SN / MAC parhe</li><li>Camera / USB / Bluetooth scanner</li><li>ONT ya STB khud pehchane</li><li>SN, MAC, customer se search</li></ul></div>
-    <div class="card"><h3>📊 Report &amp; hifazat</h3><ul><li>Stock, ledger, customer history</li><li>Kaam report (date range)</li><li>Print, PDF, Excel</li><li>PIN, encrypted, weekly backup</li></ul></div>
-  </div>
-</div></section>
-
-<section class="alt" id="compare"><div class="wrap">
-  <div class="eyebrow">Muqabla</div>
-  <h2>Akela ya Office?</h2>
-  <p class="sub">Dono mein stock ka poora kaam ek jaisa hai — farq sirf team ka hai.</p>
-  <table class="compare">
-    <tr><th></th><th>Akela</th><th>Office</th></tr>
-    <tr><td>Stock, connection, complaint, recovery</td><td class="y">✓</td><td class="y">✓</td></tr>
-    <tr><td>Scan, search, reports, backup, update</td><td class="y">✓</td><td class="y">✓</td></tr>
-    <tr><td>Devices</td><td>1</td><td>Admin + 10</td></tr>
-    <tr><td>Staff ke phones / teams</td><td class="n">—</td><td class="y">✓</td></tr>
-    <tr><td>Product approval, kaam report (har banda)</td><td class="n">—</td><td class="y">✓</td></tr>
-    <tr><td>Qeemat (ek dafa)</td><td><b>Rs 3,000</b></td><td><b>Rs 12,000</b></td></tr>
-  </table>
-</div></section>
-
-<section id="buy"><div class="wrap">
-  <div class="eyebrow">Khareedein</div>
-  <h2>Trial aur license</h2>
-  <p class="sub">Pehle 7 din poora version free. Pasand aaye to:</p>
-  <div class="steps">
-    <div><b>Machine ID</b> — APK: Menu &gt; License · PC: About &gt; License. Copy karein.</div>
-    <div><b>WhatsApp</b> — Machine ID, plan aur apna / company ka naam <a href="https://wa.me/923396258977">0339-6258977</a> par bhejein.</div>
-    <div><b>Payment</b> — Easypaisa / JazzCash / bank.</div>
-    <div><b>Activate</b> — license key paste karke ACTIVATE. Data pehle jaisa mehfooz.</div>
-  </div>
-  <p class="payline">1 saal ki updates free · key sirf usi device ke liye.</p>
-</div></section>
-
-<section class="alt" id="faq"><div class="wrap">
-  <div class="eyebrow">Sawal jawab</div>
-  <h2>Aam sawal</h2>
-  <div style="margin-top:12px">
-    <details><summary>Internet zaroori hai?</summary><p>Nahi. Akela mein bilkul nahi. Office mein staff ke phones admin PC / phone se usi WiFi ya hotspot par jurte hain.</p></details>
-    <details><summary>Update karne se data to nahi jayega?</summary><p>Nahi. App ke andar "Update" se naya version aata hai, data wahin rehta hai. Phir bhi hafte mein ek dafa khud backup banta hai.</p></details>
-    <details><summary>Purana Excel data daal sakte hain?</summary><p>Haan. Purana data import ho jata hai — naam ya ID na bhi ho to bhi — aur search mein milta hai.</p></details>
-    <details><summary>Baad mein Akela se Office par ja sakte hain?</summary><p>Haan. WhatsApp karein — data wahi rehta hai, sirf naya license key lagta hai.</p></details>
-  </div>
-</div></section>
-
-<section id="contact"><div class="wrap contact">
-  <div class="t"><h2>WSNex se rabta</h2><p class="sub" style="margin:0">License, online version, ya apne kaam ke mutabiq software — WhatsApp karein.</p></div>
-  <a class="btn primary" id="wa" href="https://wa.me/923396258977?text=Assalam%20o%20Alaikum%2C%20NexOps%20ke%20baare%20mein">WhatsApp 0339 6258977</a>
+<body class="home">
+<header><div class="wrap bar"><a class="brand" href="./"><img src="nexops-icon.svg" width="32" height="32" alt="NexOps"><span>NexOps</span></a>
+<nav aria-label="Main"><a href="./" aria-current=page>Home</a><a href="./#who">Qeemat</a><a href="download.html">Download</a><a href="./#faq">Sawal</a></nav>
+<button class="mode" id="mode" type="button" aria-label="Light / Dark"><svg class="i moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg><svg class="i sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2m0 15v2M2.5 12h2m15 0h2M5.3 5.3l1.4 1.4m10.6 10.6 1.4 1.4m0-13.4-1.4 1.4M6.7 17.3l-1.4 1.4"/></svg></button></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="lead"><h1>Har ONT, har meter cable ka hisaab</h1>
+<p class="sub">FTTH aur ISP stock ka software. Phone aur PC par, internet ke baghair bhi.</p><div class="cta" id="cta"><a class="btn" data-os="apk" href="https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><span>Android APK<small><span data-rel="NexOps.apk" data-k="size">109 MB</span></small></span></a><a class="btn line" data-os="win" href="https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6m-3-4v4"/></svg><span>Windows PC<small><span data-rel="NexOps-Windows.zip" data-k="size">81 MB</span></small></span></a></div>
+<p class="hint">7 din free, phir ek dafa Rs 3,000 se. Version <span data-rel="" data-k="ver">9.5</span>. Android 7+, Windows 10 / 11.</p></div>
+<div class="duo"><img class="pc" src="img/pc1.jpg" width="960" height="600" alt="NexOps PC dashboard: har product ka stock"><img class="ph" src="img/screen1.jpg" width="540" height="1110" alt="NexOps Android home: mera stock aur server online"></div></div></section>
+<section class="s"><div class="wrap "><div class="sum"><div><b>40</b><span>Opening</span></div><i aria-hidden="true">−</i><div><b>15</b><span>Use hue</span></div><i aria-hidden="true">=</i><div class="eq"><b>25</b><span>Baqi ONT</span></div>
+<p>Misaal. Jo aaya, jo laga aur jo bacha, teeno app khud jorti hai. Kis ne lagaya aur kis customer par, ye bhi saath likha hota hai.</p></div></div></section>
+<section class="s" id="screens"><div class="wrap "><div class="show"><div><h2>Phone par field ka kaam</h2><p class="sub">Ye asal app ki screens hain.</p></div><div class="phones"><figure><img src="img/screen2.jpg" width="540" height="1110" alt="NexOps Use form: customer ID se khud bhari maloomat aur cable handover" loading=lazy decoding="async"><figcaption>Use form: ID likhein, baqi khud</figcaption></figure><figure><img src="img/screen3.jpg" width="540" height="1110" alt="NexOps kaam report teams ke hisaab se" loading=lazy decoding="async"><figcaption>Kaam report, team ke hisaab se</figcaption></figure><figure><img src="img/screen4.jpg" width="540" height="1110" alt="NexOps cloud backup recovery code aur stock report" loading=lazy decoding="async"><figcaption>Cloud backup aur stock report</figcaption></figure></div></div>
+<h2 style="margin-top:32px">PC par office ka kaam</h2><div class="pcs" style="margin-top:16px"><figure><img src="img/pc4.jpg" width="960" height="600" alt="NexOps PC stock report opening se balance tak" loading=lazy decoding="async"><figcaption>Stock report: opening se balance tak, har product</figcaption></figure><figure><img src="img/pc2.jpg" width="960" height="600" alt="NexOps PC Use form" loading=lazy decoding="async"><figcaption>Use aur complaint form</figcaption></figure><figure><img src="img/pc3.jpg" width="960" height="600" alt="NexOps PC kaam report" loading=lazy decoding="async"><figcaption>Har bande ka kaam, rozana graph</figcaption></figure></div></div></section>
+<section class="s" id="who"><div class="wrap "><h2>Aap ka kaam kaisa hai?</h2><ul class="ways">
+<li><a href="#akela"><h3>Akela kaam karta hoon</h3><p>Ek banda, ek phone ya ek PC. Apna stock aur apne connections.</p><b>Rs 3,000</b><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></li>
+<li><a href="#office"><h3>Office ya chhota ISP</h3><p>Admin aur 4 se 10 log. Staff ke phones office WiFi par admin se jurte hain.</p><b>Rs 12,000</b><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></li>
+<li><a href="#online"><h3>Kai branches, online</h3><p>Field staff kahin se bhi internet par.</p><b>Jald aa raha</b><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></li></ul></div></section>
+<section class="s" id="akela"><div class="wrap plan"><div><h2>Akela</h2><p class="sub">Apna store khud sambhalte hain, ek hi jagah, ek hi device par. Kisi approval ki zaroorat nahi.</p><ul class="ok"><li>Sirf phone ya sirf PC, server nahi</li><li>Apne products khud banayein, badlein, hatayein</li><li>Connection form: naam, ID, package, area, DC / FAT, GPS, power</li><li>SN / MAC scan, ONT ya STB khud pehchane</li><li>SN, MAC ya customer se poori history</li><li>Purana data import, opening stock tareekh ke saath</li><li>Hafte mein ek dafa khud backup</li><li>Excel aur PDF reports</li><li>Light / dark aur rang apni pasand ke</li><li>App ke andar se update, data wahin</li></ul></div>
+<div class="side"><p class="price">Rs 3,000<small>ek dafa, lifetime</small></p><a class="btn " href="https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk">Android APK</a><a class="btn line" href="https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip">Windows PC</a><ol class="num"><li>Install karein, 7 din free</li><li>Phone par <b>Akela</b> chunein, PC par <b>Sirf main</b></li><li>Products aur opening stock daalein, kaam shuru</li></ol></div></div></section>
+<section class="s" id="office"><div class="wrap plan"><div><h2>Office network</h2><p class="sub">Admin <b>PC ya Android phone</b>, aur staff ke phones usi WiFi ya hotspot par. Akela wala sab kuch, aur team ka poora nizaam.</p><ul class="ok"><li>Admin PC (EXE) ya admin phone (APK)</li><li>Har team sirf apna data dekhe</li><li>Staff ka data Team Admin, phir Super Admin tak (WiFi / P2P)</li><li>Naya product sirf Super Admin ki approval se</li><li>Kaam report: kis ne kitne connection aur complaint</li><li>Maal issue karein, lene wala accept kare</li><li>Phone QR se register, admin approve kare</li><li>Data staff ke phone mein bhi, admin ke paas bhi</li><li>PIN ya fingerprint lock, encrypted sync</li><li>Super Admin apna role kisi ko de sakta hai</li></ul></div>
+<div class="side"><p class="price">Rs 12,000<small>ek dafa, admin aur 10 users. Is se zyada: Rs 500 fi user</small></p><a class="btn " href="https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps-Windows.zip">Office PC (server)</a><a class="btn line" href="https://github.com/nexopsapp/nexopsapp.github.io/releases/latest/download/NexOps.apk">Admin phone / staff APK</a><ol class="num"><li>PC setup mein <b>Team</b>, ya admin phone par <b>Team admin</b></li><li>Users banayein: <b>Admin</b> ya <b>Staff</b></li><li>Staff phone par <b>Company / team</b>, phir admin ka QR scan</li></ol></div></div></section>
+<section class="s" id="online"><div class="wrap plan"><div><h2>Companies, online</h2><p class="sub">Jald aa raha hai. Kai branches aur field staff internet par. Hum aap ka account bana kar dete hain.</p><ul class="ok"><li>Owner, Admin / Supervisor aur staff</li><li>Har jagah se login, web aur APK</li></ul></div>
+<div class="side"><p class="price">Monthly<small>har branch ka. Abhi offline (WiFi) version istemal karein</small></p><a class="btn " href="https://wa.me/923396258977?text=Assalam%20o%20Alaikum%2C%20NexOps%20online%20(company)%20version%20ke%20baare%20mein">WhatsApp par rabta</a></div></div></section>
+<section class="s" id="features"><div class="wrap "><h2>FTTH ke rozana ke kaam ke liye</h2><div class="groups">
+<div><h3>Stock</h3><ul><li>SN / MAC tracking</li><li>Cable loops, meter khud</li><li>Opening stock, decimal bhi (0.5)</li><li>Minimum stock alert</li></ul></div>
+<div><h3>Field ka kaam</h3><ul><li>Connection form, GPS, power</li><li>Complaint: naya lagaya, purana nikala</li><li>Recovery aur faulty devices</li><li>Form ki photos</li></ul></div>
+<div><h3>Scan aur search</h3><ul><li>Photo se SN / MAC parhe</li><li>Camera, USB, Bluetooth scanner</li><li>ONT ya STB khud pehchane</li><li>SN, MAC, customer se search</li></ul></div>
+<div><h3>Report aur hifazat</h3><ul><li>Stock, ledger, customer history</li><li>Kaam report, tareekh ke hisaab se</li><li>Print, PDF, Excel</li><li>PIN, encryption, weekly backup</li></ul></div></div></div></section>
+<section class="s" id="compare"><div class="wrap split"><div><h2>Akela ya Office?</h2><p class="sub">Stock ka kaam dono mein ek jaisa hai. Farq sirf team ka hai.</p></div><div class="ax" style="margin-top:0"><div role="group" aria-label="Akela aur Office ka muqabla" data-container-corner="" class="astryx-table-scroll-wrapper xw2csxc x5lxg6s xojxgvx x1fcf3bl xx6qvi6 xxlrtwf x1ddsecl x15mokao x1pf40mn x1ga7v0g x3s3gbr xbiv7yw xr4wx9 x16uus16 x5vugwh x1k57tk5 x1vidyx5 x1t137rt x1jhp3zv xx47ajj xyk55c9 xyto64x x4ncuvb" style="--x-overflowX:clip;--x-overflowY:clip;overscroll-behavior-x:auto" data-scroll-axis="inline" data-scroll-inline-start="true" data-scroll-inline-end="true" data-scroll-block-start="true" data-scroll-block-end="true"><div style="overflow:visible" data-scroll-content=""><table class="astryx-table xh8yej3 x1mwwwfo x1gukg7c x140o2bo xmorb0d xya44xs xjb2p0i x1tgivj0" style="min-width:180px"><thead class="astryx-table-header"><tr class="astryx-table-row x139im0d x12omqrk xjsxhw0"><th data-column-key="c0" scope="col" title="Kya milta hai" class="astryx-table-header-cell x2mo6ok xv1l7n4 x1yc453h xce4md1 x1k2i0l5 xlz1w5s x1lpvlbs xcr08ib x1kq96og x9f619 x6ivs5n x92x3c3 x1q0q8m5 xw8gpjh xb3r6kr xlyipyv xfl0izk x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1" data-density="balanced" style="width:33.33333333333333%;min-width:60px">Kya milta hai</th><th data-column-key="c1" scope="col" title="Akela" class="astryx-table-header-cell x2mo6ok xv1l7n4 x1yc453h xce4md1 x1k2i0l5 xlz1w5s x1lpvlbs xcr08ib x1kq96og x9f619 x6ivs5n x92x3c3 x1q0q8m5 xw8gpjh xb3r6kr xlyipyv xfl0izk x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1" data-density="balanced" style="width:33.33333333333333%;min-width:60px">Akela</th><th data-column-key="c2" scope="col" title="Office" class="astryx-table-header-cell x2mo6ok xv1l7n4 x1yc453h xce4md1 x1k2i0l5 xlz1w5s x1lpvlbs xcr08ib x1kq96og x9f619 x6ivs5n x92x3c3 x1q0q8m5 xw8gpjh xb3r6kr xlyipyv xfl0izk x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1" data-density="balanced" style="width:33.33333333333333%;min-width:60px">Office</th></tr></thead><tbody class="astryx-table-body"><tr class="astryx-table-row x139im0d x12omqrk xjsxhw0" data-parity="odd"><td class="astryx-table-cell xce4md1 xrrkdod xjm74w1 xw6l6zx x9f619 xb3r6kr x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1 xxymvpz xswejui x1gxz47l xf76hwg x1tnk5uh x1bougdg x1q0q8m5 xw8gpjh x1lczva8 xjnv0ub x1ea2at x15skwfs x1f4wvdr x2euz0u x9a7to x90dban x8qyx5 x1uwli9g" data-density="balanced">Stock, connection, complaint, recovery</td><td class="astryx-table-cell xce4md1 xrrkdod xjm74w1 xw6l6zx x9f619 xb3r6kr x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1 xxymvpz xswejui x1gxz47l xf76hwg x1tnk5uh x1bougdg x1q0q8m5 xw8gpjh x1lczva8 xjnv0ub x1ea2at x15skwfs x1f4wvdr x2euz0u x9a7to x90dban x8qyx5 x1uwli9g" data-density="balanced">Haan</td><td class="astryx-table-cell xce4md1 xrrkdod xjm74w1 xw6l6zx x9f619 xb3r6kr x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1 xxymvpz xswejui x1gxz47l xf76hwg x1tnk5uh x1bougdg x1q0q8m5 xw8gpjh x1lczva8 xjnv0ub x1ea2at x15skwfs x1f4wvdr x2euz0u x9a7to x90dban x8qyx5 x1uwli9g" data-density="balanced">Haan</td></tr><tr class="astryx-table-row x139im0d x12omqrk xjsxhw0" data-parity="even"><td class="astryx-table-cell xce4md1 xrrkdod xjm74w1 xw6l6zx x9f619 xb3r6kr x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1 xxymvpz xswejui x1gxz47l xf76hwg x1tnk5uh x1bougdg x1q0q8m5 xw8gpjh x1lczva8 xjnv0ub x1ea2at x15skwfs x1f4wvdr x2euz0u x9a7to x90dban x8qyx5 x1uwli9g" data-density="balanced">Scan, search, reports, backup, update</td><td class="astryx-table-cell xce4md1 xrrkdod xjm74w1 xw6l6zx x9f619 xb3r6kr x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1 xxymvpz xswejui x1gxz47l xf76hwg x1tnk5uh x1bougdg x1q0q8m5 xw8gpjh x1lczva8 xjnv0ub x1ea2at x15skwfs x1f4wvdr x2euz0u x9a7to x90dban x8qyx5 x1uwli9g" data-density="balanced">Haan</td><td class="astryx-table-cell xce4md1 xrrkdod xjm74w1 xw6l6zx x9f619 xb3r6kr x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1 xxymvpz xswejui x1gxz47l xf76hwg x1tnk5uh x1bougdg x1q0q8m5 xw8gpjh x1lczva8 xjnv0ub x1ea2at x15skwfs x1f4wvdr x2euz0u x9a7to x90dban x8qyx5 x1uwli9g" data-density="balanced">Haan</td></tr><tr class="astryx-table-row x139im0d x12omqrk xjsxhw0" data-parity="odd"><td class="astryx-table-cell xce4md1 xrrkdod xjm74w1 xw6l6zx x9f619 xb3r6kr x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1 xxymvpz xswejui x1gxz47l xf76hwg x1tnk5uh x1bougdg x1q0q8m5 xw8gpjh x1lczva8 xjnv0ub x1ea2at x15skwfs x1f4wvdr x2euz0u x9a7to x90dban x8qyx5 x1uwli9g" data-density="balanced">Devices</td><td class="astryx-table-cell xce4md1 xrrkdod xjm74w1 xw6l6zx x9f619 xb3r6kr x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1 xxymvpz xswejui x1gxz47l xf76hwg x1tnk5uh x1bougdg x1q0q8m5 xw8gpjh x1lczva8 xjnv0ub x1ea2at x15skwfs x1f4wvdr x2euz0u x9a7to x90dban x8qyx5 x1uwli9g" data-density="balanced">1</td><td class="astryx-table-cell xce4md1 xrrkdod xjm74w1 xw6l6zx x9f619 xb3r6kr x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1 xxymvpz xswejui x1gxz47l xf76hwg x1tnk5uh x1bougdg x1q0q8m5 xw8gpjh x1lczva8 xjnv0ub x1ea2at x15skwfs x1f4wvdr x2euz0u x9a7to x90dban x8qyx5 x1uwli9g" data-density="balanced">Admin + 10</td></tr><tr class="astryx-table-row x139im0d x12omqrk xjsxhw0" data-parity="even"><td class="astryx-table-cell xce4md1 xrrkdod xjm74w1 xw6l6zx x9f619 xb3r6kr x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1 xxymvpz xswejui x1gxz47l xf76hwg x1tnk5uh x1bougdg x1q0q8m5 xw8gpjh x1lczva8 xjnv0ub x1ea2at x15skwfs x1f4wvdr x2euz0u x9a7to x90dban x8qyx5 x1uwli9g" data-density="balanced">Staff ke phones aur teams</td><td class="astryx-table-cell xce4md1 xrrkdod xjm74w1 xw6l6zx x9f619 xb3r6kr x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1 xxymvpz xswejui x1gxz47l xf76hwg x1tnk5uh x1bougdg x1q0q8m5 xw8gpjh x1lczva8 xjnv0ub x1ea2at x15skwfs x1f4wvdr x2euz0u x9a7to x90dban x8qyx5 x1uwli9g" data-density="balanced">Nahi</td><td class="astryx-table-cell xce4md1 xrrkdod xjm74w1 xw6l6zx x9f619 xb3r6kr x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1 xxymvpz xswejui x1gxz47l xf76hwg x1tnk5uh x1bougdg x1q0q8m5 xw8gpjh x1lczva8 xjnv0ub x1ea2at x15skwfs x1f4wvdr x2euz0u x9a7to x90dban x8qyx5 x1uwli9g" data-density="balanced">Haan</td></tr><tr class="astryx-table-row x139im0d x12omqrk xjsxhw0" data-parity="odd"><td class="astryx-table-cell xce4md1 xrrkdod xjm74w1 xw6l6zx x9f619 xb3r6kr x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1 xxymvpz xswejui x1gxz47l xf76hwg x1tnk5uh x1bougdg x1q0q8m5 xw8gpjh x1lczva8 xjnv0ub x1ea2at x15skwfs x1f4wvdr x2euz0u x9a7to x90dban x8qyx5 x1uwli9g" data-density="balanced">Product approval, har bande ki kaam report</td><td class="astryx-table-cell xce4md1 xrrkdod xjm74w1 xw6l6zx x9f619 xb3r6kr x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1 xxymvpz xswejui x1gxz47l xf76hwg x1tnk5uh x1bougdg x1q0q8m5 xw8gpjh x1lczva8 xjnv0ub x1ea2at x15skwfs x1f4wvdr x2euz0u x9a7to x90dban x8qyx5 x1uwli9g" data-density="balanced">Nahi</td><td class="astryx-table-cell xce4md1 xrrkdod xjm74w1 xw6l6zx x9f619 xb3r6kr x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1 xxymvpz xswejui x1gxz47l xf76hwg x1tnk5uh x1bougdg x1q0q8m5 xw8gpjh x1lczva8 xjnv0ub x1ea2at x15skwfs x1f4wvdr x2euz0u x9a7to x90dban x8qyx5 x1uwli9g" data-density="balanced">Haan</td></tr><tr class="astryx-table-row x139im0d x12omqrk xjsxhw0" data-parity="even"><td class="astryx-table-cell xce4md1 xrrkdod xjm74w1 xw6l6zx x9f619 xb3r6kr x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1 xxymvpz xswejui x1gxz47l xf76hwg x1tnk5uh x1bougdg x1q0q8m5 xw8gpjh x1lczva8 xjnv0ub x1ea2at x15skwfs x1f4wvdr x2euz0u x9a7to x90dban x8qyx5 x1uwli9g" data-density="balanced">Qeemat (ek dafa)</td><td class="astryx-table-cell xce4md1 xrrkdod xjm74w1 xw6l6zx x9f619 xb3r6kr x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1 xxymvpz xswejui x1gxz47l xf76hwg x1tnk5uh x1bougdg x1q0q8m5 xw8gpjh x1lczva8 xjnv0ub x1ea2at x15skwfs x1f4wvdr x2euz0u x9a7to x90dban x8qyx5 x1uwli9g" data-density="balanced">Rs 3,000</td><td class="astryx-table-cell xce4md1 xrrkdod xjm74w1 xw6l6zx x9f619 xb3r6kr x1mzt3pk xh6pgkp x9bi00s x1w6xuo5 xzt5qtd xf9a2z1 xxymvpz xswejui x1gxz47l xf76hwg x1tnk5uh x1bougdg x1q0q8m5 xw8gpjh x1lczva8 xjnv0ub x1ea2at x15skwfs x1f4wvdr x2euz0u x9a7to x90dban x8qyx5 x1uwli9g" data-density="balanced">Rs 12,000</td></tr></tbody></table></div></div></div></div></section>
+<section class="s" id="buy"><div class="wrap "><h2>Trial aur license</h2><p class="sub">Pehle 7 din poora version free. Pasand aaye to:</p><ol class="steps four">
+<li><h3>Machine ID copy karein</h3><p>Phone: Menu, phir License. PC: About, phir License.</p></li>
+<li><h3>WhatsApp karein</h3><p>Machine ID, plan aur apna ya company ka naam <a href="https://wa.me/923396258977">0339-6258977</a> par.</p></li>
+<li><h3>Payment</h3><p>Easypaisa, JazzCash ya bank.</p></li>
+<li><h3>Activate</h3><p>License key paste kar ke ACTIVATE. Data pehle jaisa rehta hai.</p></li></ol>
+<p class="small gap">1 saal ki updates free. Key sirf usi device ke liye hai.</p></div></section>
+<section class="s" id="faq"><div class="wrap split"><h2>Aam sawal</h2><div><details><summary>Internet zaroori hai?<svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Nahi. Akela mein bilkul nahi. Office mein staff ke phones admin PC ya phone se usi WiFi ya hotspot par jurte hain.</p></details><details><summary>Update karne se data to nahi jayega?<svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Nahi. App ke andar Update se naya version aata hai, data wahin rehta hai. Phir bhi hafte mein ek dafa khud backup banta hai.</p></details><details><summary>Purana Excel data daal sakte hain?<svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Haan. Purana data import ho jata hai, naam ya ID na bhi ho to bhi, aur search mein milta hai.</p></details><details><summary>Baad mein Akela se Office par ja sakte hain?<svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Haan. WhatsApp karein. Data wahi rehta hai, sirf naya license key lagta hai.</p></details></div></div></section>
+<section class="s"><div class="wrap "><h2>Guides</h2><ul class="guides"><li><a href="download.html">Install karein</a><span>Phone aur PC par, qadam ba qadam</span></li><li><a href="sn-mac-tracking.html">SN aur MAC ka hisaab</a><span>Ek ONT ki poori kahani</span></li><li><a href="cable-stock-hisaab.html">Cable ka hisaab meter mein</a><span>Loop ki reading se</span></li><li><a href="ftth-stock-management-software.html">In English</a><span>FTTH stock software for ISPs</span></li></ul></div></section>
+<section class="s" id="contact"><div class="wrap contact"><div class="t"><h2>WSNex se rabta</h2><p class="sub">License, online version, ya apne kaam ke mutabiq software.</p></div>
+  <a class="btn" id="wa" href="https://wa.me/923396258977?text=Assalam%20o%20Alaikum%2C%20NexOps%20ke%20baare%20mein">WhatsApp 0339 6258977</a>
+<!--/nx:top-->
   <a class="btn" href="mailto:rskacademy159@gmail.com?subject=NexOps">rskacademy159@gmail.com</a>
-</div></section>
-
-<div class="wrap"><footer><span>© <span id="yr"></span> NexOps · Developed by <b>WSNex</b></span><a href="https://wsnex.github.io/">wsnex.github.io</a></footer></div>
-<script>
-(function () {
-  // Downloads isi repo ki "latest" release se (GitHub khud APK + EXE banata hai)
-  var host = location.hostname, owner = 'wsnex', repo = 'nexops';
-  if (/\.github\.io$/.test(host)) {
-    owner = host.split('.')[0];
-    var seg = location.pathname.split('/').filter(Boolean)[0];
-    repo = (seg && seg.indexOf('.') < 0) ? seg : host;   // nexops.github.io -> repo "nexops.github.io"
-  }
-  var base = 'https://github.com/' + owner + '/' + repo + '/releases/latest/download/';
-  document.querySelectorAll('.dl-apk').forEach(function (a) { a.href = base + 'NexOps.apk'; });
-  document.querySelectorAll('.dl-win').forEach(function (a) { a.href = base + 'NexOps-Windows.zip'; });
-  var wa = document.getElementById('wa').href;
-  document.getElementById('waTop').href = wa;
-  document.querySelectorAll('.wa-company').forEach(function (a) {
-    a.href = 'https://wa.me/923396258977?text=' + encodeURIComponent('Assalam o Alaikum, NexOps online (company) version ke baare mein');
-  });
-  document.getElementById('yr').textContent = new Date().getFullYear();
-  var root = document.documentElement, btn = document.getElementById('mode');
-  function label() { btn.textContent = root.classList.contains('dark') ? '☀ Light' : '🌙 Dark'; }
-  label();
-  btn.onclick = function () {
-    root.classList.toggle('dark'); label();
-    try { localStorage.setItem('nx_site_mode', root.classList.contains('dark') ? 'dark' : 'light'); } catch (e) {}
-  };
-})();
-</script>
+<!--nx:end--></div></section>
+</main>
+<footer><div class="wrap"><strong>NexOps</strong><span>Developed by <a href="https://wsnex.github.io/">WSNex</a></span><ul><li><a href="download.html">Download</a></li><li><a href="sn-mac-tracking.html">SN / MAC</a></li><li><a href="cable-stock-hisaab.html">Cable</a></li><li><a href="ftth-stock-management-software.html">English</a></li></ul><p>© 2027 WSNex, Gujranwala</p></div></footer>
+<script src="assets/site.js?v=2" defer></script>
 </body>
 </html>
